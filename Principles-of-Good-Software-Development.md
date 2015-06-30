@@ -11,6 +11,7 @@ From a customer's perspective, good software should play a part in achieving the
 * Minimise operational overheads
 * Deliver what the customer needs
  * (business, stakeholders, clients etc)
+ * Quality of service to customers is primary
 
 # Principles
 
