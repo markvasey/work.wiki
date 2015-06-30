@@ -52,7 +52,8 @@
 
 ## Architecture
 
-* Think outside your company ie look at what companies/individuals in the outside world do
+* Think outside your company
+** ie look at what companies/individuals in the outside world do
 ** test
 
 
