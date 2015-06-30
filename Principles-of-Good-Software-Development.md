@@ -130,5 +130,5 @@ Think outside your company; look at what companies/individuals in the outside wo
 
 ### Architectural corollaries
 * Don't fall into the trap of building vertical (asset specific) solutions
-* Don't fall into the trap of building sioled (function specific) solutions
+* Don't fall into the trap of building siloed (function specific) solutions
 * Be aware of building a complex, siloed utopian architecture
