@@ -48,7 +48,7 @@ From a customer's perspective, good software should play a part in achieving the
 * Keep good people
  * Hire motivated, smart people and provide an environment for them to deliver properly
 * Don’t tolerate mediocrity
- * Pro-actively exit the “bottom” 10% of the workforce every 6 months
+ * Proactively exit the “bottom” 10% of the workforce (say every 6 year)
 
 ## Architecture
 
