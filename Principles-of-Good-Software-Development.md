@@ -14,12 +14,17 @@ From a customer's perspective, good software should play a part in achieving the
 
 # Principles
 
-## Data Quality
+## Data Basics
 
 * Data are facts
-* Facts must have common keys (eg identifier, version)
+* Facts must have common keys (eg identifier)
 * Facts should have a master source
 * There can be many master sources, but only one master source for a given fact
+* A fact should be [versioned](https://en.wikipedia.org/wiki/Version_control)
+* The history of facts should be recorded
+ * eg [bitemporal](https://en.wikipedia.org/wiki/Bitemporal_data), [tuple versioning](https://en.wikipedia.org/wiki/Tuple-versioning)
+
+## Data Quality
 * Perform [Root Cause Analysis](https://en.wikipedia.org/wiki/Root_cause_analysis) and fix data errors/inconsistencies at source
 * Prefer prevention and proactive detection rather than allowing errors to propagate
 * Enrichment of facts should be via the keys of the facts
@@ -32,6 +37,7 @@ From a customer's perspective, good software should play a part in achieving the
 * Publish data to the master source once
  * Don't forward data
  * Don't pass data through intermediate systems
+ * All functions across the organisation should use the same data source(s)
 
 ### Data Governance, Architecture and Documentation
 * Metadata associated with Master sources should be documented and maintained
