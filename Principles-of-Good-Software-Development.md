@@ -142,3 +142,9 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Don't fall into the trap of building vertical (asset specific) solutions
 * Don't fall into the trap of building siloed (function specific) solutions
 * Be aware of building a complex, siloed utopian architecture
+
+## Testing
+* Incorporate testing into development so that unit testing is standard
+* Implement assurance tests (agreed with product owners, stakeholders etc)
+* Automate testing
+* Promote visibility and transparency of the test results data to all stakeholders
