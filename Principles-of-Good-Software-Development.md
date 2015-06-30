@@ -95,7 +95,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * not through org or process, through culture and constant collaboration
 * Incentivise teams to fix issues rather than work around them
  * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
-* Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys) to properly understand an issue
+* Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys)([six-sigma](https://en.wikipedia.org/wiki/Six_Sigma)) to properly understand an issue
  * Properly understand the actual low-level cause not just a symptom
 * Federate architecture (enterprise/systems/data)
  * Prefer good culture, cross-team collaboration to ivory towers
