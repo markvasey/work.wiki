@@ -1,4 +1,3 @@
-[[Hadoop Landscape]], 
 [[Hardare Review]]
 
 **Big Data**
