@@ -41,10 +41,12 @@
  * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
 
 ## People
+* Hire good people
+* Let them do their job
 * Keep good people
+ * Hire motivated, smart people and provide an environment for them to deliver properly
 * Pro-actively exit the “bottom” 10% of the workforce every 6 months
  * Don’t tolerate mediocrity
- * Hire motivated, smart people and provide an environment for them to deliver properly
 
 ## Infrastructure (Hardware)
 
