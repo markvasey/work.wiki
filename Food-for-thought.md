@@ -1,3 +1,14 @@
+<DIV class=ExternalClassD20F0BF58F114D88B2833F9A275902AA>
+<DIV><A href="http://scale-out-blog.blogspot.co.uk/2013/02/data-fabric-design-patterns-fabric.html?m=1">The Scale-Out Blog: Data Fabric Design Patterns: Fabric Connector</A>&nbsp;</DIV>
+<DIV><A href="http://java.dzone.com/articles/data-service-data-fabric">Data-as-a-Service: The data fabric for clouds</A>&nbsp;</DIV>
+<DIV><A href="http://m.networkworld.com/news/tech/2006/081406-data-fabric.html#mobify-bookmark">Data fabric keeps information consistent</A>&nbsp;</DIV>
+<DIV><A href="http://soa.sys-con.com/node/250517">Enterprise Data Fabric (EDF) | SOA World Magazine</A>&nbsp;</DIV>
+<DIV><A href="http://www.slideshare.net/gojkoadzic/how-an-enterprise-data-fabric-edf-can-improve-resiliency-and-performance">How an Enterprise Data Fabric (EDF) can improve resiliency and performance</A>&nbsp;</DIV>
+<DIV><A href="http://nstore.accenture.com/IM/FinancialServices/AccentureLibrary/data/pdf/cm-data-fabric.pdf">nstore.accenture.com/IM/FinancialServices/AccentureLibrary/data/pdf/cm-data-fabric.pdf</A>&nbsp;</DIV>
+<DIV><A href="http://scale-out-blog.blogspot.co.uk/2013/02/introducing-data-fabric-design-for.html?m=1">The Scale-Out Blog: Introducing Data Fabric Design for Commodity SQL Databases</A>&nbsp;</DIV>
+<DIV><A href="http://mobile.capco.com/capco-institute/research-thoughts/data-fabric">Capco - Data Fabric</A>&nbsp;</DIV>
+<DIV><A href="http://community.gemstone.com/pages/viewpage.action?pageId=6032133">What Is an Enterprise Data Fabric?</A></DIV></DIV>
+
 **Big Data**
 * [Big Data- University of Tsukuba, Japan](http://mcsoc-forum.org/2013/files/HideyukiKawashima_MCSoC2013.pdf)
 * [Big Data: A Brief(ish) History](http://smartdatacollective.com/bernardmarr/303401/big-data-briefish-history-everyone-should-read)
