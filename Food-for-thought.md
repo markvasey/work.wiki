@@ -63,7 +63,7 @@
 * [The next big thing in big data: fast data](http://natishalom.typepad.com/nati_shaloms_blog/2014/06/the-next-big-thing-in-big-data-fast-data.html)
 * [What's in store for big data and security](http://searchsecurity.techtarget.com/feature/The-NoSQL-challenge-Whats-in-store-for-big-data-and-security)
 * [Introduction to Distributed Systems](http://book.mixu.net/distsys/single-page.html) - such as Amazon's Dynamo, Google's BigTable and MapReduce, Apache's Hadoop and so on
-* [How Is Google Analytics So Damn Fast?](http://java.dzone.com/articles/how-google-analytics-so-damn) (principles of k/v stores) : [[someimportant kv architectural points behind Data Fabric|some important k/v architectural points behind Data Fabric]]....
+* [How Is Google Analytics So Damn Fast?](http://java.dzone.com/articles/how-google-analytics-so-damn)
 
 ** Java**
 * [QCon London: Low latency Java in the real world - LMAX Exchange and the Zing JVM](http://www.slideshare.net/AzulSystems/qcon-london-low-latency-java-in-the-real-world-lmax-exchange-and-the-zing-jvm)
