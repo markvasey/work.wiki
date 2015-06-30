@@ -29,6 +29,7 @@ From a customer's perspective, good software should play a part in achieving the
 * Perform [Root Cause Analysis](https://en.wikipedia.org/wiki/Root_cause_analysis) and fix data errors/inconsistencies at source
 * Prefer prevention and proactive detection rather than allowing errors to propagate
 * Enrichment of facts should be via the keys of the facts
+* Minimise manual data adjustments and corrections; reduce operational overheads
 
 ### Data Quality Corollaries
 * A fact should have a single master source
