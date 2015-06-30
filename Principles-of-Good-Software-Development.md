@@ -57,6 +57,8 @@ From a customer's perspective, good software should play a part in achieving the
 * Focus bespoke engineering effort on differentiating services
  * Consider off-the-shelf products and re-use for routine services
 
+### Architectural Principles
+
 Think outside your company; look at what companies/individuals in the outside world do.
 
 * Prefer open standards to proprietary inventions
