@@ -1,4 +1,3 @@
-[[HPC NoSQL feedback]], 
 [[Hadoop Landscape]], 
 [[Hardare Review]]
 
