@@ -151,6 +151,8 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Design for automation
 * Consider scalability - up and down!
 * Think about how cost effective it is (easy to understand, optimise)
+* Focus bespoke engineering effort on differentiating services
+ * Consider off-the-shelf products and re-use for routine services
 
 ### Enterprise Architecture Factorisation
 * Consider layers:
@@ -162,6 +164,7 @@ Think outside your company; look at what companies/individuals in the outside wo
  * ...
 * Look for similarities and synergies
  * with a view to building cross-function, cross-asset services
+ * Avoid clear duplication; try to re-use
 
 ### Architectural corollaries
 * Don't fall into the trap of building vertical (asset specific) solutions
