@@ -135,6 +135,10 @@ Think outside your company; look at what companies/individuals in the outside wo
  * Avoid vendor lock-in by abstracting the integration points
  * Allow for technology swap-outs in the future
  * Use the core functionality of the software package, not every feature
+* Plan for operational monitoring early
+ * expose run-time performance metrics
+ * [KPIs](https://en.wikipedia.org/wiki/Performance_indicator) with [SLAs](https://en.wikipedia.org/wiki/Service-level_agreement) etc
+ * eg to enable continuous monitoring of [STP](https://en.wikipedia.org/wiki/Straight-through_processing)
 
 ### Architectural Drivers
 * Identify a simple architecture
