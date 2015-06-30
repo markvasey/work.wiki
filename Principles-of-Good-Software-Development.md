@@ -34,6 +34,7 @@ From a customer's perspective, good software should play a part in achieving the
  * Reduce data duplication
  * Minimise the need for reconciliations
  * Where possible only amend data at its master source
+ * Data "copies" can lead to bifurcation, divergence, staleness and the need for reconciliation
 * Publish data to the master source once
  * Don't forward data
  * Don't pass data through intermediate systems
