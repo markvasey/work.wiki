@@ -16,7 +16,9 @@ From a customer's perspective, good software should play a part in achieving the
 
 # Principles
 
-## Data Basics
+## Data
+
+### Data Modelling
 
 * Data are facts
 * Facts should have keys ([identifier](https://en.wikipedia.org/wiki/Identifier))
@@ -26,13 +28,13 @@ From a customer's perspective, good software should play a part in achieving the
 * The history of facts should be recorded
  * eg [bitemporal](https://en.wikipedia.org/wiki/Bitemporal_data), [tuple versioning](https://en.wikipedia.org/wiki/Tuple-versioning)
 
-## Data Quality
+### Data Quality
 * Perform [Root Cause Analysis](https://en.wikipedia.org/wiki/Root_cause_analysis) and fix data errors/inconsistencies at source
 * Prefer prevention and proactive detection rather than allowing errors to propagate
 * Enrichment of facts should be via the keys of the facts
 * Minimise manual data adjustments and corrections; reduce operational overheads
 
-### Data Quality Corollaries
+#### Data Quality Corollaries
 * A fact should have a single master source
  * Reduce data duplication
  * Minimise the need for reconciliations
@@ -53,18 +55,6 @@ From a customer's perspective, good software should play a part in achieving the
 
 Consider data obfuscation, for instance when publishing for example by copying from production to test.
 
-## Data Services
-* Prefer enterprise strength technology solutions
- * For example, spreadsheets can rapidly get out of control
-* Prefer shared services
- * For example, bifurcated and stale copies on email, can rapidly get out of control
-
-### Data Service Corollaries
-* Data should be made available via quality services that meet organisational requirements
-* Do not (force application teams to) store local copies or duplicate data
-* Prefer application teams to obtain data from the master sources
- * at run-time, on-demand, as required, rather than caching locally
-
 ## Software & Automation
 
 * Optimise what you have
@@ -78,7 +68,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * Minimise/remove handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
-## Services
+### Services
 * Read [Jeff Bezos' mandate](http://apievangelist.com/2012/01/12/the-secret-to-amazons-success-internal-apis/)
 * Use open-standards APIs
  * eg REST, SQL, ODBC, JDBC
@@ -86,6 +76,19 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * eg Authentication, Authorisation, Enablement, Perimissions
  * eg CRUD, Query, Streaming
  * eg Transactions support
+
+
+### Data Services
+* Prefer enterprise strength technology solutions
+ * For example, spreadsheets can rapidly get out of control
+* Prefer shared services
+ * For example, bifurcated and stale copies on email, can rapidly get out of control
+
+#### Data Service Corollaries
+* Data should be made available via quality services that meet organisational requirements
+* Do not (force application teams to) store local copies or duplicate data
+* Prefer application teams to obtain data from the master sources
+ * at run-time, on-demand, as required, rather than caching locally
 
 ## Culture
 
@@ -108,7 +111,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * which could be the world, or within your own organisation
 * Think [LEAN](http://www.lean.org/WhatsLean/)
 
-## People
+### People
 * Hire good people
 * Let them do their job
 * Keep good people
@@ -146,6 +149,11 @@ Think outside your company; look at what companies/individuals in the outside wo
  * [KPIs](https://en.wikipedia.org/wiki/Performance_indicator) with [SLAs](https://en.wikipedia.org/wiki/Service-level_agreement) etc
  * eg to enable continuous monitoring of [STP](https://en.wikipedia.org/wiki/Straight-through_processing)
 
+#### Architectural corollaries
+* Don't fall into the trap of building vertical (asset specific) solutions
+* Don't fall into the trap of building siloed (function specific) solutions
+* Be aware of building a complex, siloed utopian architecture
+
 ### Architectural Drivers
 * Identify a simple architecture
  * If you can't express an idea simply, it probably isn't simple
@@ -167,11 +175,6 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Look for similarities and synergies
  * with a view to building cross-function, cross-asset services
  * Avoid clear duplication; try to re-use systems, services, components etc
-
-### Architectural corollaries
-* Don't fall into the trap of building vertical (asset specific) solutions
-* Don't fall into the trap of building siloed (function specific) solutions
-* Be aware of building a complex, siloed utopian architecture
 
 ## Testing
 * Incorporate testing into development so that unit testing is standard
