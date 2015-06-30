@@ -1,6 +1,6 @@
-[[HPC NoSQL feedback]]
-[[Hadoop Landscape]]
-[[Hardare Review]]
+[HPC NoSQL feedback]
+[Hadoop Landscape]
+[Hardare Review]
 
 * [Big Data- University of Tsukuba, Japan](http://mcsoc-forum.org/2013/files/HideyukiKawashima_MCSoC2013.pdf)
 * [Big Data: A Brief(ish) History](http://smartdatacollective.com/bernardmarr/303401/big-data-briefish-history-everyone-should-read)
