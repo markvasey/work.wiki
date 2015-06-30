@@ -1,3 +1,5 @@
+**Data Fabric**
+
 <DIV class=ExternalClassD20F0BF58F114D88B2833F9A275902AA>
 <DIV><A href="http://scale-out-blog.blogspot.co.uk/2013/02/data-fabric-design-patterns-fabric.html?m=1">The Scale-Out Blog: Data Fabric Design Patterns: Fabric Connector</A>&nbsp;</DIV>
 <DIV><A href="http://java.dzone.com/articles/data-service-data-fabric">Data-as-a-Service: The data fabric for clouds</A>&nbsp;</DIV>
