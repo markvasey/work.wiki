@@ -26,7 +26,7 @@
  * let’s not have handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
-## People & Culture
+## Culture
 
 * Embrace Agile – small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
  * without tight coupling to the rest of the org / architecture
@@ -36,12 +36,15 @@
  * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
 * Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys) to properly understand an issue
  * Properly understand the actual low-level cause not just a symptom
-* Pro-actively exit the “bottom” 10% of the workforce every 6 months
- * Don’t tolerate mediocrity
- * Hire motivated, smart people and provide an environment for them to deliver properly
 * Federate architecture (enterprise/systems/data)
  * Prefer good culture, cross-team collaboration to ivory towers
  * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
+
+## People
+* Keep good people
+* Pro-actively exit the “bottom” 10% of the workforce every 6 months
+ * Don’t tolerate mediocrity
+ * Hire motivated, smart people and provide an environment for them to deliver properly
 
 ## Infrastructure (Hardware)
 
