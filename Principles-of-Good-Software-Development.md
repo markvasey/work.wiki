@@ -1,5 +1,7 @@
 # High-level Objectives
 
+From a customer's perspective, good software should play a part in achieving the following for their business.
+
 * Minimise Costs
 * Minimise people
  * Prefer automation over expensive humans
