@@ -6,10 +6,12 @@ From a customer's perspective, good software should play a part in achieving the
 * Optimise Costs
 * Optimise people
  * Prefer automation over expensive humans
+
 **Smarter**
 * Eliminate inefficiencies
 * Simplify; reduce complexity
 * Minimise operational overheads
+
 **Better**
 * Deliver what the customer needs
  * (business, stakeholders, clients etc)
