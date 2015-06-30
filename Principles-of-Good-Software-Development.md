@@ -4,6 +4,7 @@
 * Minimise people; prefer automation over expensive humans
 * Minimise operational overheads
 * Simplify; reduce complexity
+* Eliminate inefficiencies
 * Deliver what the customer (business, stakeholders, clients etc) need
 
 # Principles
@@ -77,6 +78,9 @@
 * Federate architecture (enterprise/systems/data)
  * Prefer good culture, cross-team collaboration to ivory towers
  * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
+* Embrace (internal) Open Source
+ * If you build something useful, be prepared to share your service with the community
+ * Which could be the word, or within your own organisation
 
 ## People
 * Hire good people
@@ -95,16 +99,16 @@
 
 ## Architecture
 
-* Think outside your company
-  * ie look at what companies/individuals in the outside world do
- * Prefer open standards to proprietary inventions
- * Prefer open source software to vendor lock-in
- * Prefer established design patterns to one-off solutions
- * Prefer collaboration and knowledge sharing to committees and process
- * Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
- * Prefer delivery to presentation
- * Prefer engineering diagrams and code to powerpoint, word
- * Prefer evolution to revolution (less risky)
+Think outside your company; look at what companies/individuals in the outside world do.
+
+* Prefer open standards to proprietary inventions
+* Prefer open source software to vendor lock-in
+* Prefer established design patterns to one-off solutions
+* Prefer collaboration and knowledge sharing to committees and process
+* Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
+* Prefer delivery to presentation
+* Prefer engineering diagrams and code to powerpoint, word
+* Prefer evolution to revolution (less risky)
 
 ### Architectural Drivers
 * Identify a simple architecture
