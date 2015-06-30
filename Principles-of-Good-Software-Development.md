@@ -47,6 +47,16 @@ From a customer's perspective, good software should play a part in achieving the
 
 ## Architecture
 
+### Architectural Drivers
+* Identify a simple architecture
+ * If you can't express an idea simply, it probably isn't simple
+ * Make it is as simple as possible, but not simpler
+* Design for automation
+* Consider scalability - up and down!
+* Think about how cost effective it is (easy to understand, optimise)
+* Focus bespoke engineering effort on differentiating services
+ * Consider off-the-shelf products and re-use for routine services
+
 Think outside your company; look at what companies/individuals in the outside world do.
 
 * Prefer open standards to proprietary inventions
@@ -72,16 +82,6 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Don't fall into the trap of building vertical (asset specific) solutions
 * Don't fall into the trap of building siloed (function specific) solutions
 * Be aware of building a complex, siloed utopian architecture
-
-### Architectural Drivers
-* Identify a simple architecture
- * If you can't express an idea simply, it probably isn't simple
- * Make it is as simple as possible, but not simpler
-* Design for automation
-* Consider scalability - up and down!
-* Think about how cost effective it is (easy to understand, optimise)
-* Focus bespoke engineering effort on differentiating services
- * Consider off-the-shelf products and re-use for routine services
 
 ### Enterprise Architecture Factorisation
 * Consider layers:
