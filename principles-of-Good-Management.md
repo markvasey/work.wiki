@@ -14,7 +14,6 @@
 * [How I Got My Team To Fail More](http://blogs.hbr.org/2013/09/how-i-got-my-team-to-fail-more/)
 * [Rightshifting and the Marshall Model](http://flowchainsensei.wordpress.com/2013/09/15/rightshifting-and-the-marshall-model-class-101/) - organisational maturity
 * [The Embarrassment of Complexity](http://blogs.hbr.org/2013/10/the-embarrassment-of-complexity/) - don't under-rate human; don't just rely on metrics
-* [[In praise of micromanagement]]
 * [Strategy Must Be Dynamic](http://blogs.msdn.com/b/jmeier/archive/2013/10/19/strategy-must-be-dynamic.aspx)
 * [Is Offshoring Less Expensive? Exposing Another Management Myth](http://www.jrothman.com/blog/mpd/2013/09/is-offshoring-less-expensing-exposing-another-management-myth.html)
 * [Is Your Door Really Always Open?](http://www.inc.com/magazine/201311/jason-fried/what-open-door-policies-actually-mean.html)
