@@ -20,7 +20,7 @@ From a customer's perspective, good software should play a part in achieving the
 * Facts must have common keys (eg identifier, version)
 * Facts should have a master source
 * There can be many master sources, but only one master source for a given fact
-* Establish root cause and fix data errors/inconsistencies at source
+* Perform [Root Cause Analysis](https://en.wikipedia.org/wiki/Root_cause_analysis) and fix data errors/inconsistencies at source
 * Prefer prevention and proactive detection rather than allowing errors to propagate
 * Enrichment of facts should be via the keys of the facts
 
