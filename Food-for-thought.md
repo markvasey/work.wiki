@@ -15,7 +15,6 @@
 * [Please stop calling databases CP or AP (Kleppmann)](https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html)
 * [Deconstructing the `CAP theorem' for CM and DevOps](http://markburgess.org/blog_cap.html)
 * [Transactional NoSQL Database](http://www.infoq.com/articles/MarkLogic-NoSQL-with-Transactions) [CAP/ACID with NoSQL] - review of CAP and implications on ACID - no conflict even by Brewer
-* [[CAP ACID advice|some thoughts]]
 * [Linearizability versus Serializability](http://www.bailis.org/blog/linearizability-versus-serializability/)
 * [CAP and ACID in practice with Java](http://www.infoq.com/articles/MarkLogic-NoSQL-with-Transactions) - MarkLogic
 * [Multi-Version Concurrency Control (MVCC)](http://www.xaprb.com/blog/2014/12/08/eventual-consistency-simpler-than-mvcc/)
