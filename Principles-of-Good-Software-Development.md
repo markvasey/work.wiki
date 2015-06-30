@@ -53,6 +53,9 @@
 ## Architecture
 
 * Think outside your company ie look at what companies/individuals in the outside world do
+** test
+
+
 ** Prefer open standards to proprietary inventions
 ** Prefer open source software to vendor lock-in
 ** Prefer established design patterns to one-off solutions
