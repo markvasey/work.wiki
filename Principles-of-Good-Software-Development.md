@@ -68,14 +68,17 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Reduce complexity rather than building on it
 * Automate processes rather than employing people to provide operational processing
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
- * let’s not have handovers, written SLAS, email, “over-the-fence” mentality
+ * Minimise/remove handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
 ## Culture
 
-* Embrace Agile – small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
+* Embrace Agile
+ * small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
  * without tight coupling to the rest of the org / architecture
-* Embrace DevOps – which means get rid of IT Support teams, get rid of Infrastructure teams – combine dev & ops as one
+* Embrace DevOps
+ * which means get rid of IT Support teams, get rid of Infrastructure teams
+ * combine dev & ops as one
  * not through org or process, through culture and constant collaboration
 * Incentivise teams to fix issues rather than work around them
  * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
@@ -85,20 +88,20 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * Prefer good culture, cross-team collaboration to ivory towers
  * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
 * Embrace (internal) Open Source
- * If you build something useful, be prepared to share your service with the community
- * Which could be the word, or within your own organisation
+ * If you build something useful, share your service with the community
+ * which could be the world, or within your own organisation
 
 ## People
 * Hire good people
 * Let them do their job
 * Keep good people
  * Hire motivated, smart people and provide an environment for them to deliver properly
-* Pro-actively exit the “bottom” 10% of the workforce every 6 months
- * Don’t tolerate mediocrity
+* Don’t tolerate mediocrity
+ * Pro-actively exit the “bottom” 10% of the workforce every 6 months
 
 ## Infrastructure (Hardware)
 
-* Prefer cloud over managing and maintaining our own data centres / servers / infrastructure
+* Prefer cloud over managing and maintaining your own data centers / servers / infrastructure
 * Prefer tools over manual processes/procedures
 * Prefer scripts/code over documentation
 * Prefer machines over people
@@ -113,7 +116,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Prefer collaboration and knowledge sharing to committees and process
 * Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
 * Prefer delivery to presentation
-* Prefer engineering diagrams and code to powerpoint, word
+* Prefer engineering diagrams and code to PowerPoint, Word etc
 * Prefer evolution to revolution (less risky)
 
 ### Architectural Drivers
