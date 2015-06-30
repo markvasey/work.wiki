@@ -17,14 +17,14 @@
 ## Software & Automation
 
 * Optimise what you have
-** Prefer incremental improvement to new build / replace
-** Unless the 5-why’s and these rules clearly indicate build/buy is better
+ * Prefer incremental improvement to new build / replace
+ * Unless the 5-why’s and these rules clearly indicate build/buy is better
 * Reduce complexity rather than building on it
 * Automate processes rather than employing people to provide operational processing
 * The control agenda can lead to more complexity, worse data flows, poorer data quality by facilitating the management of issues rather than addressing them
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
-** - let’s not have handovers, written SLAS, email, “over-the-fence” mentality
-** Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
+ * - let’s not have handovers, written SLAS, email, “over-the-fence” mentality
+ * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
 ## People & Culture
 
