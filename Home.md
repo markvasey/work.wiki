@@ -7,7 +7,7 @@ Articles:
 * [Some interesting (technology) reads](Some-interesting-technology-reads)
 
 --
-
-* [Food for Thought: Data](Food-for-thought-data)
-* [Food for Thought: Management](Food-for-thought-Management)
-* [Food for Thought: Development Methodologies](Food-for-thought-development-methodologies)
+**Food for Thought**
+* [Data](Food-for-thought-data)
+* [Management](Food-for-thought-Management)
+* [Development Methodologies](Food-for-thought-development-methodologies)
