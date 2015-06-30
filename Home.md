@@ -1,7 +1,7 @@
 Articles:
 
-* [Principle of Good Management](Principles-of-Good-Management)
-* [Principles of Good Software Development](Principles-of-Good-Software-Development)
+* [Food for Thought: Management](Principles-of-Good-Management)
+* [Food for Thought: Software Development](Principles-of-Good-Software-Development)
 * [Some interesting (technology) reads](Some-interesting-technology-reads)
 
 --
