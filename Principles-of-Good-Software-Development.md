@@ -2,6 +2,7 @@
 
 From a customer's perspective, good software should play a part in achieving the following for their business.
 
+* Think [LEAN](http://www.lean.org/WhatsLean/)
 * Optimise Costs
 * Optimise people
  * Prefer automation over expensive humans
@@ -47,12 +48,6 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * For example, spreadsheets can rapidly get out of control
 * Prefer shared services
  * For example, bifurcated and stale copies on email, can rapidly get out of control
-* Use open-standards APIs
- * eg REST, SQL, _DBC
-* Provide fit-for-purpose APIs
- * eg Authentication, Authorisation, Enablement, Perimissions
- * eg CRUD, Query, Streaming
- * eg Transactions support
 
 ### Data Service Corollaries
 * Data should be made available via quality services that meet organisational requirements
@@ -70,6 +65,15 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
  * Minimise/remove handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
+
+## Services
+* Read [Jeff Bezos' mandate](http://apievangelist.com/2012/01/12/the-secret-to-amazons-success-internal-apis/)
+* Use open-standards APIs
+ * eg REST, SQL, _DBC
+* Provide fit-for-purpose APIs
+ * eg Authentication, Authorisation, Enablement, Perimissions
+ * eg CRUD, Query, Streaming
+ * eg Transactions support
 
 ## Culture
 
