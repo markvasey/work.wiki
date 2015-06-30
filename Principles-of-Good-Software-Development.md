@@ -118,6 +118,12 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * Minimise/remove handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
+### Testing
+* Incorporate testing into development so that unit testing is standard
+* Implement assurance tests (agreed with product owners, stakeholders etc)
+* Automate testing
+* Promote visibility and transparency of the test results data to all stakeholders
+
 ### Services
 * Read [Jeff Bezos' mandate](http://apievangelist.com/2012/01/12/the-secret-to-amazons-success-internal-apis/)
 * Use open-standards APIs
@@ -126,7 +132,6 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * eg Authentication, Authorisation, Enablement, Perimissions
  * eg CRUD, Query, Streaming
  * eg Transactions support
-
 
 ### Data Services
 * Prefer enterprise strength technology solutions
@@ -175,9 +180,3 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Prefer tools over manual processes/procedures
 * Prefer scripts/code over documentation
 * Prefer machines over people
-
-## Testing
-* Incorporate testing into development so that unit testing is standard
-* Implement assurance tests (agreed with product owners, stakeholders etc)
-* Automate testing
-* Promote visibility and transparency of the test results data to all stakeholders
