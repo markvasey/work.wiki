@@ -17,7 +17,7 @@ From a customer's perspective, good software should play a part in achieving the
 ## Data Basics
 
 * Data are facts
-* Facts must have common keys (eg identifier)
+* Facts should have keys ([identifier](https://en.wikipedia.org/wiki/Identifier))
 * Facts should have a master source
 * There can be many master sources, but only one master source for a given fact
 * A fact should be [versioned](https://en.wikipedia.org/wiki/Version_control)
