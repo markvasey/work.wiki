@@ -29,19 +29,19 @@
 ## People & Culture
 
 * Embrace Agile – small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
-** without tight coupling to the rest of the org / architecture
+ * without tight coupling to the rest of the org / architecture
 * Embrace DevOps – which means get rid of IT Support teams, get rid of Infrastructure teams – combine dev & ops as one
-** not through org or process, through culture and constant collaboration
+ * not through org or process, through culture and constant collaboration
 * Incentivise teams to fix issues rather than work around them
-** If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
+ * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
 * Use the “5-why’s” to properly understand an issue (https://en.wikipedia.org/wiki/5_Whys)
-** Properly understand the actual low-level cause not just a symptom
+ * Properly understand the actual low-level cause not just a symptom
 * Pro-actively exit the “bottom” 10% of the workforce every 6 months
-** Don’t tolerate mediocrity
-** Hire motivated, smart people and provide an environment for them to deliver properly
+ * Don’t tolerate mediocrity
+ * Hire motivated, smart people and provide an environment for them to deliver properly
 * Federate architecture (enterprise/systems/data)
-** Prefer good culture, cross-team collaboration to ivory towers
-** Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
+ * Prefer good culture, cross-team collaboration to ivory towers
+ * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
 
 ## Infrastructure (Hardware)
 
@@ -53,17 +53,14 @@
 ## Architecture
 
 * Think outside your company
-** ie look at what companies/individuals in the outside world do
-** test
-
-
-** Prefer open standards to proprietary inventions
-** Prefer open source software to vendor lock-in
-** Prefer established design patterns to one-off solutions
-** Prefer collaboration and knowledge sharing to committees and process
-** Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
-** Prefer delivery to presentation
-** Prefer engineering diagrams and code to powerpoint, word
+  * ie look at what companies/individuals in the outside world do
+ * Prefer open standards to proprietary inventions
+ * Prefer open source software to vendor lock-in
+ * Prefer established design patterns to one-off solutions
+ * Prefer collaboration and knowledge sharing to committees and process
+ * Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
+ * Prefer delivery to presentation
+ * Prefer engineering diagrams and code to powerpoint, word
 * Look for similarities and synergies, with a view to building cross-function, cross-asset services – rather than factoring by vertical (asset class) or perceived function (pricing, risk).
-** factor as data services, computation services, workflow services, user interaction services, collaboration services etc
+ * factor as data services, computation services, workflow services, user interaction services, collaboration services etc
 * Define a clean, scalable (up and down), cost effective (easy to understand, optimise) architecture rather than complex, siloed utopian ones:
