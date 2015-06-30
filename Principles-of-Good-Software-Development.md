@@ -2,7 +2,6 @@
 
 From a customer's perspective, good software should play a part in achieving the following for their business.
 
-* Think [LEAN](http://www.lean.org/WhatsLean/)
 * Optimise Costs
 * Optimise people
  * Prefer automation over expensive humans
@@ -107,6 +106,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Embrace (internal) Open Source
  * If you build something useful, share your service with the community
  * which could be the world, or within your own organisation
+* Think [LEAN](http://www.lean.org/WhatsLean/)
 
 ## People
 * Hire good people
