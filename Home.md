@@ -6,5 +6,5 @@ Articles:
 
 --
 
-* [Food for Thought](Food-for-thought)
-* [Food for thought: Development Methodologies](Food-for-thought-development-methodologies)
+* [Food for Thought: Data](Food-for-thought)
+* [Food for Thought: Development Methodologies](Food-for-thought-development-methodologies)
