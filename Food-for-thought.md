@@ -11,6 +11,7 @@
 <DIV><A href="http://mobile.capco.com/capco-institute/research-thoughts/data-fabric">Capco - Data Fabric</A>&nbsp;</DIV>
 <DIV><A href="http://community.gemstone.com/pages/viewpage.action?pageId=6032133">What Is an Enterprise Data Fabric?</A></DIV></DIV>
 
+
 **Big Data**
 * [Big Data- University of Tsukuba, Japan](http://mcsoc-forum.org/2013/files/HideyukiKawashima_MCSoC2013.pdf)
 * [Big Data: A Brief(ish) History](http://smartdatacollective.com/bernardmarr/303401/big-data-briefish-history-everyone-should-read)
