@@ -166,7 +166,7 @@ Think outside your company; look at what companies/individuals in the outside wo
  * ...
 * Look for similarities and synergies
  * with a view to building cross-function, cross-asset services
- * Avoid clear duplication; try to re-use
+ * Avoid clear duplication; try to re-use systems, services, components etc
 
 ### Architectural corollaries
 * Don't fall into the trap of building vertical (asset specific) solutions
