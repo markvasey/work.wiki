@@ -4,6 +4,7 @@
 * Minimise people; prefer automation over expensive humans
 * Minimise operational overheads
 * Simplify; reduce complexity
+* Deliver what the customer (business, stakeholders, clients etc) need
 
 # Principles
 
