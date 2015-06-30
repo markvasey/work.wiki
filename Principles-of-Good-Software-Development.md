@@ -69,7 +69,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
 ## Services
 * Read [Jeff Bezos' mandate](http://apievangelist.com/2012/01/12/the-secret-to-amazons-success-internal-apis/)
 * Use open-standards APIs
- * eg REST, SQL, _DBC
+ * eg REST, SQL, ODBC, JDBC
 * Provide fit-for-purpose APIs
  * eg Authentication, Authorisation, Enablement, Perimissions
  * eg CRUD, Query, Streaming
