@@ -33,6 +33,7 @@
 
 ### Data Legal, Regulatory and Control Concerns
 * Data must take into account all applicable local legislation, statutory obligations and relevant company policies
+* Data must abide by all relevant IT, audit, data secrecy and security policies 
 * Consider data obfuscation, for instance when publishing for example by copying from production to test
 
 ## Data Services
