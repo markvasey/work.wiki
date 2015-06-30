@@ -1,5 +1,4 @@
 **Data Fabric**
-
 <DIV class=ExternalClassD20F0BF58F114D88B2833F9A275902AA>
 <DIV><A href="http://scale-out-blog.blogspot.co.uk/2013/02/data-fabric-design-patterns-fabric.html?m=1">The Scale-Out Blog: Data Fabric Design Patterns: Fabric Connector</A>&nbsp;</DIV>
 <DIV><A href="http://java.dzone.com/articles/data-service-data-fabric">Data-as-a-Service: The data fabric for clouds</A>&nbsp;</DIV>
@@ -10,7 +9,7 @@
 <DIV><A href="http://scale-out-blog.blogspot.co.uk/2013/02/introducing-data-fabric-design-for.html?m=1">The Scale-Out Blog: Introducing Data Fabric Design for Commodity SQL Databases</A>&nbsp;</DIV>
 <DIV><A href="http://mobile.capco.com/capco-institute/research-thoughts/data-fabric">Capco - Data Fabric</A>&nbsp;</DIV>
 <DIV><A href="http://community.gemstone.com/pages/viewpage.action?pageId=6032133">What Is an Enterprise Data Fabric?</A></DIV></DIV>
-
+ 
 
 **Big Data**
 * [Big Data- University of Tsukuba, Japan](http://mcsoc-forum.org/2013/files/HideyukiKawashima_MCSoC2013.pdf)
