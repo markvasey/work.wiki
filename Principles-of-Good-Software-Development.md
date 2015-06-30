@@ -23,16 +23,23 @@
  * Reduce data duplication
  * Minimise the need for reconciliations
  * Where possible only amend data at its master source
+* Publish data to the master source once
+ * Don't forward data
+ * Don't pass data through intermediate systems
 
 ### Data Governance, Architecture and Documentation
 * Metadata associated with Master sources should be documented and maintained
  * This governance could be called Data Architecture
 
-### Legalities etc
+### Data Legal, Regulatory and Control Concerns
 * Data must take into account all applicable local legislation, statutory obligations and relevant company policies
 * Consider data obfuscation, for instance when publishing for example by copying from production to test
 
 ## Data Services
+* Prefer enterprise strength technology solutions
+ * For example, spreadsheets can rapidly get out of control
+* Prefer shared services
+ * For example, bifurcated and stale copies on email, can rapidly get out of control
 * Use open-standards APIs
  * eg REST, SQL, *DBC
 * Provide fit-for-purpose APIs
