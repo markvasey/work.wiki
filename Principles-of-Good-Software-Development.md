@@ -16,6 +16,35 @@ From a customer's perspective, good software should play a part in achieving the
 
 # Principles
 
+## Culture
+
+* Embrace Agile
+ * small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
+ * without tight coupling to the rest of the org / architecture
+* Embrace DevOps
+ * which means get rid of IT Support teams, get rid of Infrastructure teams
+ * combine dev & ops as one
+ * not through org or process, through culture and constant collaboration
+* Incentivise teams to fix issues rather than work around them
+ * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
+* Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys)([six-sigma](https://en.wikipedia.org/wiki/Six_Sigma)) to properly understand an issue
+ * Properly understand the actual low-level cause not just a symptom
+* Federate architecture (enterprise/systems/data)
+ * Prefer good culture, cross-team collaboration to ivory towers
+ * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
+* Embrace (internal) Open Source
+ * If you build something useful, share your service with the community
+ * which could be the world, or within your own organisation
+* Think [LEAN](http://www.lean.org/WhatsLean/)
+
+### People
+* Hire good people
+* Let them do their job
+* Keep good people
+ * Hire motivated, smart people and provide an environment for them to deliver properly
+* Don’t tolerate mediocrity
+ * Pro-actively exit the “bottom” 10% of the workforce every 6 months
+
 ## Architecture
 
 Think outside your company; look at what companies/individuals in the outside world do.
@@ -144,35 +173,6 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Do not (force application teams to) store local copies or duplicate data
 * Prefer application teams to obtain data from the master sources
  * at run-time, on-demand, as required, rather than caching locally
-
-## Culture
-
-* Embrace Agile
- * small teams, self-sufficient, driven by product visions, serving customers, that can change direction quickly
- * without tight coupling to the rest of the org / architecture
-* Embrace DevOps
- * which means get rid of IT Support teams, get rid of Infrastructure teams
- * combine dev & ops as one
- * not through org or process, through culture and constant collaboration
-* Incentivise teams to fix issues rather than work around them
- * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
-* Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys)([six-sigma](https://en.wikipedia.org/wiki/Six_Sigma)) to properly understand an issue
- * Properly understand the actual low-level cause not just a symptom
-* Federate architecture (enterprise/systems/data)
- * Prefer good culture, cross-team collaboration to ivory towers
- * Facilitate with good information sharing tools (best of breed wiki’s, best of breed CASE tools, open access to information)
-* Embrace (internal) Open Source
- * If you build something useful, share your service with the community
- * which could be the world, or within your own organisation
-* Think [LEAN](http://www.lean.org/WhatsLean/)
-
-### People
-* Hire good people
-* Let them do their job
-* Keep good people
- * Hire motivated, smart people and provide an environment for them to deliver properly
-* Don’t tolerate mediocrity
- * Pro-actively exit the “bottom” 10% of the workforce every 6 months
 
 ## Infrastructure (Hardware)
 
