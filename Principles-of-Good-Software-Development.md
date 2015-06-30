@@ -12,6 +12,8 @@ From a customer's perspective, good software should play a part in achieving the
 * Deliver what the customer needs
  * (business, stakeholders, clients etc)
  * Quality of service to customers is primary
+* Minimise the need for [End-User Developed Applications](https://en.wikipedia.org/wiki/End-user_development)
+ * In a large enterprise, proliferation of EUDAs can become a burden
 
 # Principles
 
