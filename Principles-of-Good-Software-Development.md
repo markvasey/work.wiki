@@ -104,6 +104,27 @@
  * Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
  * Prefer delivery to presentation
  * Prefer engineering diagrams and code to powerpoint, word
-* Look for similarities and synergies, with a view to building cross-function, cross-asset services – rather than factoring by vertical (asset class) or perceived function (pricing, risk).
- * factor as data services, computation services, workflow services, user interaction services, collaboration services etc
-* Define a clean, scalable (up and down), cost effective (easy to understand, optimise) architecture rather than complex, siloed utopian ones:
+ * Prefer evolution to revolution (less risky)
+
+### Architectural Drivers
+* Identify a simple architecture
+ * If you can't express an idea simply, it probably isn't simple
+ * Make it is as simple as possible, but not simpler
+* Design for automation
+* Consider scalability - up and down!
+* Think about how cost effective it is (easy to understand, optimise)
+
+### Enterprise Architecture Factorisation
+* Consider layers:
+ * Data services
+ * Computation services
+ * Workflow services
+ * User interaction services
+ * collaboration services etc
+* Look for similarities and synergies
+ * with a view to building cross-function, cross-asset services
+
+### Architectural corollaries
+* Don't fall into the trap of building vertical (asset specific) solutions
+* Don't fall into the trap of building sioled (function specific) solutions
+* Be aware of building a complex, siloed utopian architecture
