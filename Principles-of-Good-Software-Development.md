@@ -11,16 +11,38 @@
 ## Data Quality
 
 * Data are facts
+* Facts must have common keys (eg identifier, version)
 * Facts should have a master source
 * There can be many master sources, but only one master source for a given fact
 * Root cause and fix data errors/inconsistencies
 * Prefer prevention and proactive detection rather than allowing errors to propagate
+* Enrichment of facts should be via the keys of the facts
 
 ### Data Quality Corollaries
 * A fact should have a single master source
  * Reduce data duplication
  * Minimise the need for reconciliations
  * Where possible only amend data at its master source
+
+### Data Governance, Architecture and Documentation
+* Metadata associated with Master sources should be documented and maintained
+ * This governance could be called Data Architecture
+
+### Legalities etc
+* Data must take into account all applicable local legislation, statutory obligations and relevant company policies
+* Consider data obfuscation, for instance when publishing for example by copying from production to test
+
+## Data Services
+* Use open-standards APIs
+ * eg REST, SQL, *DBC
+* Provide fit-for-purpose APIs
+ * eg CRUD, Query, Streaming, transactions
+
+### Data Service Corollaries
+* Data should be made available via quality services meeting organisational requirements
+* Do not (force application teams to) store local copies or duplicate data
+* Prefer application teams to obtain data from the master sources
+ * at run-time, on-demand, as required, rather than caching locally
 
 ## Software & Automation
 
