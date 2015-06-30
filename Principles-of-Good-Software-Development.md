@@ -124,7 +124,8 @@ Think outside your company; look at what companies/individuals in the outside wo
  * Computation services
  * Workflow services
  * User interaction services
- * collaboration services etc
+ * Collaboration services
+ * ...
 * Look for similarities and synergies
  * with a view to building cross-function, cross-asset services
 
