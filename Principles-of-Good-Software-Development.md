@@ -10,9 +10,17 @@
 
 ## Data Quality
 
-* Reduce data duplication, reconciliations
-* Root cause and remove data errors/inconsistencies
-* Prefer prevention and proactive detection rather than allowing errors to flow
+* Data are facts
+* Facts should have a master source
+* There can be many master sources, but only one master source for a given fact
+* Root cause and fix data errors/inconsistencies
+* Prefer prevention and proactive detection rather than allowing errors to propagate
+
+### Data Quality Corollaries
+* A fact should have a single master source
+ * Reduce data duplication
+ * Minimise the need for reconciliations
+ * Where possible only amend data at its master source
 
 ## Software & Automation
 
