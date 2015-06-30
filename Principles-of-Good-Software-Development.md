@@ -23,7 +23,7 @@
 * Automate processes rather than employing people to provide operational processing
 * The control agenda can lead to more complexity, worse data flows, poorer data quality by facilitating the management of issues rather than addressing them
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
- * - let’s not have handovers, written SLAS, email, “over-the-fence” mentality
+ * let’s not have handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
 
 ## People & Culture
@@ -34,7 +34,7 @@
  * not through org or process, through culture and constant collaboration
 * Incentivise teams to fix issues rather than work around them
  * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
-* Use the “5-why’s” to properly understand an issue (https://en.wikipedia.org/wiki/5_Whys)
+* Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys) to properly understand an issue
  * Properly understand the actual low-level cause not just a symptom
 * Pro-actively exit the “bottom” 10% of the workforce every 6 months
  * Don’t tolerate mediocrity
