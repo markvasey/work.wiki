@@ -1,11 +1,13 @@
 # High-level Objectives
 
 * Minimise Costs
-* Minimise people; prefer automation over expensive humans
-* Minimise operational overheads
-* Simplify; reduce complexity
+* Minimise people
+ * Prefer automation over expensive humans
 * Eliminate inefficiencies
-* Deliver what the customer (business, stakeholders, clients etc) need
+* Simplify; reduce complexity
+* Minimise operational overheads
+* Deliver what the customer needs
+ * (business, stakeholders, clients etc)
 
 # Principles
 
