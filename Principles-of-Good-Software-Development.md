@@ -16,6 +16,56 @@ From a customer's perspective, good software should play a part in achieving the
 
 # Principles
 
+## Architecture
+
+Think outside your company; look at what companies/individuals in the outside world do.
+
+* Prefer open standards to proprietary inventions
+* Prefer open source software to vendor lock-in
+* Prefer established design patterns to one-off solutions
+* Prefer ("real-time") API interfaces to ("batch-based") file interfaces
+ * A message-bus can be an API
+* Prefer collaboration and knowledge sharing to committees and process
+* Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
+* Prefer delivery to presentation
+* Prefer engineering diagrams and code to PowerPoint, Word etc
+* Prefer evolution to revolution (less risky)
+* When integrating a software package into a proprietary stack, abstract
+ * Avoid vendor lock-in by abstracting the integration points
+ * Allow for technology swap-outs in the future
+ * Use the core functionality of the software package, not every feature
+* Plan for operational monitoring early
+ * expose run-time performance metrics
+ * [KPIs](https://en.wikipedia.org/wiki/Performance_indicator) with [SLAs](https://en.wikipedia.org/wiki/Service-level_agreement) etc
+ * eg to enable continuous monitoring of [STP](https://en.wikipedia.org/wiki/Straight-through_processing)
+
+#### Architectural corollaries
+* Don't fall into the trap of building vertical (asset specific) solutions
+* Don't fall into the trap of building siloed (function specific) solutions
+* Be aware of building a complex, siloed utopian architecture
+
+### Architectural Drivers
+* Identify a simple architecture
+ * If you can't express an idea simply, it probably isn't simple
+ * Make it is as simple as possible, but not simpler
+* Design for automation
+* Consider scalability - up and down!
+* Think about how cost effective it is (easy to understand, optimise)
+* Focus bespoke engineering effort on differentiating services
+ * Consider off-the-shelf products and re-use for routine services
+
+### Enterprise Architecture Factorisation
+* Consider layers:
+ * Data services
+ * Computation services
+ * Workflow services
+ * User interaction services
+ * Collaboration services
+ * ...
+* Look for similarities and synergies
+ * with a view to building cross-function, cross-asset services
+ * Avoid clear duplication; try to re-use systems, services, components etc
+
 ## Data
 
 ### Data Modelling
@@ -125,56 +175,6 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Prefer tools over manual processes/procedures
 * Prefer scripts/code over documentation
 * Prefer machines over people
-
-## Architecture
-
-Think outside your company; look at what companies/individuals in the outside world do.
-
-* Prefer open standards to proprietary inventions
-* Prefer open source software to vendor lock-in
-* Prefer established design patterns to one-off solutions
-* Prefer ("real-time") API interfaces to ("batch-based") file interfaces
- * A message-bus can be an API
-* Prefer collaboration and knowledge sharing to committees and process
-* Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
-* Prefer delivery to presentation
-* Prefer engineering diagrams and code to PowerPoint, Word etc
-* Prefer evolution to revolution (less risky)
-* When integrating a software package into a proprietary stack, abstract
- * Avoid vendor lock-in by abstracting the integration points
- * Allow for technology swap-outs in the future
- * Use the core functionality of the software package, not every feature
-* Plan for operational monitoring early
- * expose run-time performance metrics
- * [KPIs](https://en.wikipedia.org/wiki/Performance_indicator) with [SLAs](https://en.wikipedia.org/wiki/Service-level_agreement) etc
- * eg to enable continuous monitoring of [STP](https://en.wikipedia.org/wiki/Straight-through_processing)
-
-#### Architectural corollaries
-* Don't fall into the trap of building vertical (asset specific) solutions
-* Don't fall into the trap of building siloed (function specific) solutions
-* Be aware of building a complex, siloed utopian architecture
-
-### Architectural Drivers
-* Identify a simple architecture
- * If you can't express an idea simply, it probably isn't simple
- * Make it is as simple as possible, but not simpler
-* Design for automation
-* Consider scalability - up and down!
-* Think about how cost effective it is (easy to understand, optimise)
-* Focus bespoke engineering effort on differentiating services
- * Consider off-the-shelf products and re-use for routine services
-
-### Enterprise Architecture Factorisation
-* Consider layers:
- * Data services
- * Computation services
- * Workflow services
- * User interaction services
- * Collaboration services
- * ...
-* Look for similarities and synergies
- * with a view to building cross-function, cross-asset services
- * Avoid clear duplication; try to re-use systems, services, components etc
 
 ## Testing
 * Incorporate testing into development so that unit testing is standard
