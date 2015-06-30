@@ -126,6 +126,8 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Prefer open standards to proprietary inventions
 * Prefer open source software to vendor lock-in
 * Prefer established design patterns to one-off solutions
+* Prefer ("real-time") API interfaces to ("batch-based") file interfaces
+ * A message-bus can be an API
 * Prefer collaboration and knowledge sharing to committees and process
 * Prefer time-boxed focused spikes/prototypes/proof-of-concepts to debate
 * Prefer delivery to presentation
