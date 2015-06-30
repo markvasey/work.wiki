@@ -39,7 +39,8 @@ From a customer's perspective, good software should play a part in achieving the
 ### Data Legal, Regulatory and Control Concerns
 * Data must take into account all applicable local legislation, statutory obligations and relevant company policies
 * Data must abide by all relevant IT, audit, data secrecy and security policies 
-* Consider data obfuscation, for instance when publishing for example by copying from production to test
+
+Consider data obfuscation, for instance when publishing for example by copying from production to test.
 
 ## Data Services
 * Prefer enterprise strength technology solutions
@@ -47,12 +48,14 @@ From a customer's perspective, good software should play a part in achieving the
 * Prefer shared services
  * For example, bifurcated and stale copies on email, can rapidly get out of control
 * Use open-standards APIs
- * eg REST, SQL, *DBC
+ * eg REST, SQL, _DBC
 * Provide fit-for-purpose APIs
- * eg CRUD, Query, Streaming, transactions
+ * eg Authentication, Authorisation, Enablement, Perimissions
+ * eg CRUD, Query, Streaming
+ * eg Transactions support
 
 ### Data Service Corollaries
-* Data should be made available via quality services meeting organisational requirements
+* Data should be made available via quality services that meet organisational requirements
 * Do not (force application teams to) store local copies or duplicate data
 * Prefer application teams to obtain data from the master sources
  * at run-time, on-demand, as required, rather than caching locally
@@ -64,7 +67,6 @@ From a customer's perspective, good software should play a part in achieving the
  * Unless the 5-why’s and these rules clearly indicate build/buy is better
 * Reduce complexity rather than building on it
 * Automate processes rather than employing people to provide operational processing
-* The control agenda can lead to more complexity, worse data flows, poorer data quality by facilitating the management of issues rather than addressing them
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
  * let’s not have handovers, written SLAS, email, “over-the-fence” mentality
  * Codify all important metrics/MI/control rules/measures; don’t rely on people to interpret/escalate etc
