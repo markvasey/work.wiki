@@ -1,0 +1,1 @@
+[Negotiating a pay rise](http://www.mgadams.com/2015/06/30/the-software-engineers-guide-to-negotiating-a-raise/)
