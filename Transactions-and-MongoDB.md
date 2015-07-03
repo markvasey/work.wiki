@@ -11,4 +11,5 @@ This whitepaper offers:
 Different approaches for implementing transactions 
 Pros and cons of various implementation options 
 Specific coding examples 
+
 [Download now](http://mailer.dzone.com/link.php?M=1162921&N=2626&L=13553&F=H) to understand how you can gain document-level concurrency and improve data integrity without having to rewrite code. 
