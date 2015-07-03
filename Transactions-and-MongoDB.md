@@ -1,4 +1,4 @@
-*Transactions and MongoDB: Get ACID Reliability and MVCC*
+**Transactions and MongoDB: Get ACID Reliability and MVCC**
 "The real end-game for Big Data is to have transactional and analytic data on the same database." -- David Floyer, Wikibon
 
 With its easy-to-use interface and ability to quickly change schema, it is no suprise that MongoDB has become the leading NoSQL database.
