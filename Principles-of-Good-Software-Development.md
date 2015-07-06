@@ -183,9 +183,9 @@ Consider data obfuscation, for instance when publishing for example by copying f
 
 **Services, Software Packages and Building Software**
 
-In general, one could consider buying a **platform** over buying a **service**, prefer buying a service over buying software packages, and prefer buying **software packages** over **building software**.
+In general, one could consider buying a *platform* over buying a *service*, prefer buying a service over buying software packages, and prefer buying *software packages* over *building software*.
 
-When it comes to composing a software system, there are a myriad ways of acquiring and running software.
+When it comes to composing a software system, there are a myriad ways of acquiring, integrating and running software.
 
 Software offerings:
 * Vendor Platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
