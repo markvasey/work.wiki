@@ -5,7 +5,9 @@ When it comes to composing a software system, there are a myriad ways of acquiri
 ## Software offerings
 
 In general, one could consider:
-**buying a *platform* over buying a *service*, prefer buying a service over buying software packages, and prefer buying *software packages* over *building software***
+1. Prefer buying a *platform* over buying a *service*
+1. Prefer buying a service over buying software packages
+1. Prefer buying *software packages* over *building software*
 
 Buying a vendor platform, typically involves paying a vendor to manage the software system for you. It may be ran on-site or off-site, but the vendor will manage it all for you. Your users just use the platform.
 
