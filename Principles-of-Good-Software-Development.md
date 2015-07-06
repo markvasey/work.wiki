@@ -180,18 +180,24 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * at run-time, on-demand, as required, rather than caching locally
 
 ## Buy/Build
-* Services, Software Packages and Building Software
- * In general, consider buying service over buying software packages, and prefer buying software packages over building software.
+
+** Services, Software Packages and Building Software **
+
+In general, one could consider buying a **platform** over buying a **service**, prefer buying a service over buying software packages, and prefer buying **software packages** over **building software**.
+
+When it comes to composing a software system, there are a myriad ways of acquiring and running software.
+
+Software offerings:
+* Vendor Platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
+* [Vendor Service]([i.e. Cloud Computing](https://en.wikipedia.org/wiki/Cloud_computing))
+* [Vendor software package](https://en.wikipedia.org/wiki/Independent_software_vendor)
+* [Vendor software component](https://en.wikipedia.org/wiki/Third-party_software_component)
 
 Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
 * [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
 * [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
+* [Storage-as-a-Service](https://en.wikipedia.org/wiki/Storage_as_a_service)
 * [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
-
-Software offerings:
-* Vendor platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
-* [Vendor software package](https://en.wikipedia.org/wiki/Independent_software_vendor)
-* [Vendor software component](https://en.wikipedia.org/wiki/Third-party_software_component)
 
 Software models:
 * Open Source vs Closed Source
