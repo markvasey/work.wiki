@@ -21,7 +21,7 @@ Vendor platforms and vendor services typically both entail paying an annual lice
 
 Another option is to buy a service, and integrate that service into your system.
 
-## Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
+## Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/))
 * [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
 * [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
 * [Storage-as-a-Service](https://en.wikipedia.org/wiki/Storage_as_a_service)
