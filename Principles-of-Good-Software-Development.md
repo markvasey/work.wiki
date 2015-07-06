@@ -219,16 +219,20 @@ Some considerations:
 * Initial cost
 * Ongoing cost
 * Support & Maintenance (including cost)
+* Expected lifetime
 * Features
 * Infrastructure requirements
-* Customisability
+* Operational requirements (how is your operating model affected)
+* Customisability (what can be customised)
+* Evolvability requirements (what may need to be changed)
 * Upgrade paths
 * Cost of change
-* Cost to switch (decommission, replace)
-* Appetite to running software development
+* Cost to switch (decommission, replace, vendor lock-in)
+* Appetite to managing software development
 * Regulatory constraints (eg off-site hosting of data, encryption)
 * Service Level Agreements
 * Contractual Rights
+* Expertise required (in-house)
 
 ## Infrastructure (Hardware)
 
