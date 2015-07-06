@@ -191,6 +191,12 @@ Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-e
 Software offerings:
 * Vendor platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
 * [Vendor software package](https://en.wikipedia.org/wiki/Independent_software_vendor)
+* [Vendor software component](https://en.wikipedia.org/wiki/Third-party_software_component)
+
+Software models:
+* Open Source vs Closed Source
+* Free vs Paid
+* Open license vs Proprietary License
 
 ## Infrastructure (Hardware)
 
