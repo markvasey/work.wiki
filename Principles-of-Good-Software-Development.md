@@ -146,8 +146,6 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Optimise what you have
  * Prefer incremental improvement to new build / replace
  * Unless the 5-why’s and these rules clearly indicate build/buy is better
-* Services, Software Packages and Building Software
- * In general, consider buying service over buying software packages, and prefer buying software packages over building software.
 * Reduce complexity rather than building on it
 * Automate processes rather than employing people to provide operational processing
 * Use extensive comprehensive detailed system monitoring (hardware, software, data, workflows) tightly coupled with the DevOps team to fix issues quickly and effectively
@@ -180,6 +178,11 @@ Consider data obfuscation, for instance when publishing for example by copying f
 * Do not (force application teams to) store local copies or duplicate data
 * Prefer application teams to obtain data from the master sources
  * at run-time, on-demand, as required, rather than caching locally
+
+## Buy/Build
+* Services, Software Packages and Building Software
+ * In general, consider buying service over buying software packages, and prefer buying software packages over building software.
+
 
 ## Infrastructure (Hardware)
 
