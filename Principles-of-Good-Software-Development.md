@@ -203,6 +203,7 @@ Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-e
 * [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
 * [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
 * [Storage-as-a-Service](https://en.wikipedia.org/wiki/Storage_as_a_service)
+* [Compute-as-a-Service](https://451research.com/report-long?icid=933)
 * [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
 
 Beyond platforms and services, you can integrate a smaller scale vendor software package or some software (components) into your own system. Vendor software and components may incur an initial license (with perpetual rights to use) or an ongoing license fee.
@@ -213,6 +214,19 @@ Software models:
 * Open Source vs Closed Source
 * Free vs Paid
 * Open license vs Proprietary License
+
+Some considerations:
+* Initial cost
+* Ongoing cost
+* Support & Maintenance (including cost)
+* Features
+* Infrastructure requirements
+* Customisability
+* Upgrade paths
+* Cost of change
+* Cost to switch (decommission, replace)
+* Appetite to running software development
+* Regulatory constraints (eg off-site hosting of data, encryption)
 
 ## Infrastructure (Hardware)
 
