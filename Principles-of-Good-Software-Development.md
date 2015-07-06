@@ -181,6 +181,8 @@ Consider data obfuscation, for instance when publishing for example by copying f
 
 ## [Buy vs Build](buy-vs-build)
 
+Deserves a whole page to itself!
+
 ## Infrastructure (Hardware)
 
 * Prefer cloud over managing and maintaining your own data centers / servers / infrastructure
