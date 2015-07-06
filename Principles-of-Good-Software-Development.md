@@ -210,9 +210,9 @@ Beyond platforms and services, you can integrate a smaller scale vendor software
 
 All software has various aspects.
 
-Software models:
-* Open Source vs Closed Source
+Software aspects:
 * Free vs Paid
+* Open Source vs Closed Source
 * Open license vs Proprietary License
 
 Some considerations:
@@ -227,6 +227,8 @@ Some considerations:
 * Cost to switch (decommission, replace)
 * Appetite to running software development
 * Regulatory constraints (eg off-site hosting of data, encryption)
+* Service Level Agreements
+* Contractual Rights
 
 ## Infrastructure (Hardware)
 
