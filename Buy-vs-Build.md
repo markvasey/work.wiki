@@ -5,6 +5,7 @@ When it comes to composing a software system, there are a myriad ways of acquiri
 ## Software offerings
 
 In general, one could consider:
+
 1. Prefer buying a *platform* over buying a *service*
 2. Prefer buying a service over buying software packages
 3. Prefer buying *software packages* over *building software*
