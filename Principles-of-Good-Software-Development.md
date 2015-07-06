@@ -184,13 +184,13 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * In general, consider buying service over buying software packages, and prefer buying software packages over building software.
 
 Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
-# [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
-# [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
-# [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
+* [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
+* [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
+* [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
 
 Software offerings:
-# Vendor platform ([see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
-# Vendor software package
+* Vendor platform ([see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
+* Vendor software package
 
 ## Infrastructure (Hardware)
 
