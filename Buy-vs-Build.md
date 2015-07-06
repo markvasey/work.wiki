@@ -2,7 +2,7 @@
 
 When it comes to composing a software system, there are a myriad ways of acquiring, integrating and running software.
 
-# Software offerings
+## Software offerings
 
 In general, one could consider buying a *platform* over buying a *service*, prefer buying a service over buying software packages, and prefer buying *software packages* over *building software*.
 
@@ -17,7 +17,7 @@ Vendor platforms and vendor services typically both entail paying an annual lice
 
 Another option is to buy a service, and integrate that service into your system.
 
-# Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
+## Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
 * [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
 * [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
 * [Storage-as-a-Service](https://en.wikipedia.org/wiki/Storage_as_a_service)
@@ -26,7 +26,7 @@ Another option is to buy a service, and integrate that service into your system.
 
 Beyond platforms and services, you can integrate a smaller scale vendor software package or some software (components) into your own system. Vendor software and components may incur an initial license (with perpetual rights to use) or an ongoing license fee.
 
-# Software aspects
+## Software aspects
 
 All software has various aspects.
 
@@ -34,7 +34,7 @@ All software has various aspects.
 * Open Source vs Closed Source
 * Open license vs Proprietary License
 
-# Considerations
+## Considerations
 
 There are many considerations when determining how to run a software system.
 
