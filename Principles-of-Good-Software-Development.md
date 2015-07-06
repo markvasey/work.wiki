@@ -189,8 +189,8 @@ Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-e
 * [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
 
 Software offerings:
-* Vendor platform ([see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
-* Vendor software package
+* Vendor platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
+* [Vendor software package](https://en.wikipedia.org/wiki/Independent_software_vendor)
 
 ## Infrastructure (Hardware)
 
