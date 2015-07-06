@@ -181,7 +181,7 @@ Consider data obfuscation, for instance when publishing for example by copying f
 
 ## Buy/Build
 
-** Services, Software Packages and Building Software **
+**Services, Software Packages and Building Software**
 
 In general, one could consider buying a **platform** over buying a **service**, prefer buying a service over buying software packages, and prefer buying **software packages** over **building software**.
 
