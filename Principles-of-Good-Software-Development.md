@@ -183,9 +183,13 @@ Consider data obfuscation, for instance when publishing for example by copying f
 
 **Services, Software Packages and Building Software**
 
+When it comes to composing a software system, there are a myriad ways of acquiring, integrating and running software.
+
 In general, one could consider buying a *platform* over buying a *service*, prefer buying a service over buying software packages, and prefer buying *software packages* over *building software*.
 
-When it comes to composing a software system, there are a myriad ways of acquiring, integrating and running software.
+Buying a vendor platform, typically involves paying a vendor to manage the software system for you. It may be ran on-site or off-site, but the vendor will manage it all for you. Your users just use the platform.
+
+Vendor platforms and vendor services typically both entail paying an annual license for a period (years), and in return getting a *managed service*. 
 
 Software offerings:
 * Vendor Platform ([e.g. see: Gartner's Trading Platforms "magic quadrant"](https://www.gartner.com/doc/2949725/magic-quadrant-trading-platforms))
@@ -193,11 +197,17 @@ Software offerings:
 * [Vendor software package](https://en.wikipedia.org/wiki/Independent_software_vendor)
 * [Vendor software component](https://en.wikipedia.org/wiki/Third-party_software_component)
 
+Another option is to buy a service, and integrate that service into your system.
+
 Service offerings ([explained](http://apprenda.com/library/paas/iaas-paas-saas-explained-compared/)):
 * [Platform-as-a-Service](https://en.wikipedia.org/wiki/Platform_as_a_service)
 * [Software-as-a-Service](https://en.wikipedia.org/wiki/Software_as_a_service)
 * [Storage-as-a-Service](https://en.wikipedia.org/wiki/Storage_as_a_service)
 * [Infrastructure-as-a-Service](http://searchcloudcomputing.techtarget.com/definition/Infrastructure-as-a-Service-IaaS)
+
+Beyond platforms and services, you can integrate a smaller scale vendor software package or some software (components) into your own system. Vendor software and components may incur an initial license (with perpetual rights to use) or an ongoing license fee.
+
+All software has various aspects.
 
 Software models:
 * Open Source vs Closed Source
