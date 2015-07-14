@@ -59,3 +59,4 @@ There are many considerations when determining how to run a software system.
 * Service Level Agreements
 * Contractual Rights
 * Expertise required (in-house)
+* Risk of function fragmentation; bought "bundled" functionality duplicating what already have, so risk of fragmentation
