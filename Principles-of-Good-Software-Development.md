@@ -126,7 +126,7 @@ Think outside your company; look at what companies/individuals in the outside wo
  * Minimise the need for reconciliations
  * Where possible only amend data at its master source
  * Data "copies" can lead to bifurcation, divergence, staleness and the need for reconciliation
-* Publish data to the master source once
+* Publish data from the master source once
  * Don't forward data
  * Don't pass data through intermediate systems
  * All functions across the organisation should use the same data source(s)
