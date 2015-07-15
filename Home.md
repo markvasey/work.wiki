@@ -1,3 +1,5 @@
+![Big Data](http://mixedmedia.ie/wp-content/uploads/2013/09/data-st.jpg)
+
 Articles:
 
 * [Principles of Good Software Development](Principles-of-Good-Software-Development)
