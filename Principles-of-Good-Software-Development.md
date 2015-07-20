@@ -121,7 +121,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Minimise manual data adjustments and corrections; reduce operational overheads
 
 #### Data Quality Corollaries
-* A fact should have a single master source
+* A fact should have a single master source; there should be a single *version* of "the truth"
  * Reduce data duplication
  * Minimise the need for reconciliations
  * Where possible only amend data at its master source
@@ -130,6 +130,9 @@ Think outside your company; look at what companies/individuals in the outside wo
  * Don't forward data
  * Don't pass data through intermediate systems
  * All functions across the organisation should use the same data source(s)
+* Leverage consolidation of data (stores)
+ * Fully realise the value of the data, and minimise the costs of owning/managing the data
+ * Realise this via storing the truth once, without duplication or lossy copies
 
 ### Data Governance, Architecture and Documentation
 * Metadata associated with Master sources should be documented and maintained
@@ -166,6 +169,9 @@ Consider data obfuscation, for instance when publishing for example by copying f
  * eg Authentication, Authorisation, Enablement, Perimissions
  * eg CRUD, Query, Streaming
  * eg Transactions support
+* Converge on common APIs (technologies, patterns)
+ * where it makes sense, and in order to ease interoperability
+ * but not at the expense of innovation or evolution
 
 ### Data Services
 * Prefer enterprise strength technology solutions
