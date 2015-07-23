@@ -499,6 +499,11 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [Real-time event processing with Hadoop](http://www.infoq.com/articles/stream-processing-hadoop) 
 * [Presto with AWS](http://techblog.netflix.com/2014/10/using-presto-in-our-big-data-platform.html) - at Netflix
 
+**SAS**
+* [SAS](https://en.m.wikipedia.org/wiki/SAS_(software))
+* [SAS 9](http://www.sas.com/en_us/software/sas9.html)
+* [SAS with Oracle DB](http://support.sas.com/resources/papers/proceedings13/072-2013.pdf)
+
 **Streaming Protocols**
 * [STOMP -](http://stomp.github.io/) the Simple (or Streaming) Text Orientated Messaging Protocol.
 
