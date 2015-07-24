@@ -258,6 +258,9 @@
 * [[Stac - Kafka and Samza]]
 * [kafka-ws.md @ GitHub](https://gist.github.com/pk11/36b7526fb4a04badd7a7)
 
+**Confluent.io**
+* [High performance streaming with Kafka](http://www.confluent.io)
+
 **RabbitMQ**
 * [AMQP examples](https://www.amqp.org/about/examples)
 * [Building an ingestion system with Rabbit](http://www.cio.com/article/2856293/hadoop-successor-sparks-a-data-analysis-evolution.html)
