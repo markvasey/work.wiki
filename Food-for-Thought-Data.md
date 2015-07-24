@@ -34,6 +34,7 @@
 * [Principles of an Ideal Database Client](http://lapwinglabs.com/blog/principles-of-an-ideal-database-client)
 * [Using logs to build a solid data infrastructure [Martin Kleppmann]](http://blog.confluent.io/2015/05/27/using-logs-to-build-a-solid-data-infrastructure-or-why-dual-writes-are-a-bad-idea/)<font size="1"> - <span style="FONT-FAMILY: 'Calibri','sans-serif'">This is a very good article. It could describe RBS’ technology evolution over the last few decades, and the problems it sees now.</span></font>
 * [Highly Available Transactions: Virtues and Limitations](http://arxiv.org/pdf/1302.0309.pdf)
+* [Replicated Data Consistency Explained Through Baseball](http://research.microsoft.com/pubs/157411/ConsistencyAndBaseballReport.pdf)
 
 **Time Clocks**
 * [Time, Clocks and the Ordering of Events in a Distributed System](http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#time-clocks)
