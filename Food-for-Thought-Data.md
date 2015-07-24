@@ -239,6 +239,9 @@
 * [The Layer Concept](https://foundationdb.com/key-value-store/white-papers/the-layer-concept) - interesting articulation of stripping a DB back to basics, seperating concerns
 * [Apple Acquires Durable Database Company FoundationDB](http://techcrunch.com/2015/03/24/apple-acquires-durable-database-company-foundationdb/)
 
+**ArrangoDB**
+* [ArrangoDB - the multi-model NoSQL database](https://www.arangodb.com)
+
 **Netflix Dynomite**
 * [Netflix Dynomite](https://github.com/Netflix/dynomite)
 
