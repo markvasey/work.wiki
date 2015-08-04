@@ -115,7 +115,7 @@
 **Practice**
 * [How a Select statement is processed in PostGres](http://patshaughnessy.net/2014/10/13/following-a-select-statement-through-postgres-internals)
 
-**SQL Hadoop** (Apache, Hortonworks, Cloudera)
+**Hadoop** (Apache, Hortonworks, Cloudera)
 * [**Hadoop Technology Stack**](http://www.analyticbridge.com/profiles/blogs/hadoop-technology-stack)
 * [Hadoop 101: An Explanation of the Hadoop Ecosystem](http://java.dzone.com/articles/hadoop-101-explanation-hadoop)
 * [Hadoop 101: The Most Important Terms, Explained](http://www.plottingsuccess.com/hadoop-101-important-terms-explained-0314/)
@@ -135,6 +135,7 @@
 * [Hadoop tutorial 1](http://www.ibm.com/developerworks/data/library/techarticle/dm-1209hadoopbigdata/)
 * [hadoop 2.0 and YARN architecture](http://bigdataanalyticsnews.com/hadoop-2-0-yarn-architecture/)
 * [Hadoop as an adjunct data warehouse](https://gigaom.com/2015/02/01/hadoops-new-role-adjunct-data-warehouse/)
+8 [Hadoop and Big Data](http://www.datamation.com/data-center/hadoop-and-big-data.html) - Hadoop and Big Data are dramatically impacting business, yet the exact relationship between Hadoop and Big Data remains open to discussion.
 
 **and Pig...**
 * [Pig Latin and Hive](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Reference%20Materials/CloudDB-2014-Lect10-full.pdf)
