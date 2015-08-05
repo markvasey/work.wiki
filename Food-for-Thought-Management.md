@@ -25,6 +25,8 @@
 * [10 ways to advance your IT career](http://www.techrepublic.com/blog/10-things/10-ways-to-advance-your-it-career/) 
 * [Why everything breaks when you reach 25 employees](https://getlighthouse.com/blog/company-growth-everything-breaks-25-employees/)
 * [The best leaders are insatiable learners](http://blogs.hbr.org/2014/09/the-best-leaders-are-insatiable-learners/)
+* [How Google Sold Its Engineers on Management](https://hbr.org/2013/12/how-google-sold-its-engineers-on-management)
+* [Netflix Announces Its New ‘Unlimited’ Maternity And Paternity Leave Program](http://techcrunch.com/2015/08/04/netflix-announces-its-new-unlimited-maternity-and-paternity-leave-program/)
 
 [Performance Review Processes]
 
