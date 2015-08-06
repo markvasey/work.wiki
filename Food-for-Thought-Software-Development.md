@@ -101,6 +101,7 @@
 * [Technical debt 101](https://medium.com/@joaomilho/festina-lente-e29070811b84)
 * [What every computer programmer should know about floating point](http://email.getpocket.com/wf/click?upn=taBGH0n3p5fmoPVsUKbIpzOKIcMHCRkQOLH6JrHgae-2F2OdeHId4BQ-2BD5wKHeyYjYxOX93l0ZQfCQkKoDqwAV1yfHmX43bq20nlCdGXftEUgU5r2fAb-2B9RFwgzfj6WKmnHFeHwsHvZKNXr3WUGoNQvLLkv10SoGFw5bG1wT3B5BaIwXg7utfGgg1Rc78W7F6-2F_-2Bl23-2FiMHJvCVLZ3jcnyS69vRjNy9S-2B6FhYfbzF08cinAn9-2BljPDM1l3O0l1uCwr09YmcOddGE0S19mxfF473qEEGSgRNYt9kBqeypZWESZs8qeFzcYy9-2F5xOKvY7KEVhCQyzVqBEv-2FbVtwKWkoIz8M2xMm8-2BjPRdKKZ89LlScVs3459SIZh7QiRKz967NLttumtaqi08CA8D1mtp45GGPFzVfWFpGAdm2yuVtgfMoU5XiZu0GTzWjtHdtLMcgcSl11w5hw-2FMA-2BoV-2BdC1Ut9Y2wWvDgrDu1PyPsA-2FkCT5Dc8nfXXj5f-2B3HpZ9Cl-2BEt1hlp3aV-2BW3erIwXYbvf9-2FlZ3ci2d2D3Lp8UQ8OYMIKtNqT-2Fg1S6JmxYuDt-2FufxRaDycDju-2F9tP49YdgNsttJwLHpFefENTSqNdLki2V30RHYx7wMMw1ziJ8Ert9pv8kM0RcPksGefeKtKHAkr1pUZHURvJcExfD848YPsgQHGk3D-2FPherNjYF3WZ-2BEtgnKLgt0th921YsYIIZ2z7bFZDABDodq7mx86ZkRNNAjzfFln66o-3D)
 * [Monitoring Check Smells](http://benjiweber.co.uk/blog/2015/03/02/monitoring-check-smells/)
+* [Open Container Initiative](http://blog.docker.com/2015/07/open-container-format-progress-report/)
 
 **.NET Development**
 * [What's New in C# 5.0](http://www.codeproject.com/Articles/626723/Whats-New-in-Csharp-5-0)
