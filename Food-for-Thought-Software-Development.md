@@ -148,7 +148,7 @@
 * [How containers became a tech darling, and why Docker became their poster child](https://medium.com/s-c-a-l-e/how-containers-became-a-tech-darling-and-why-docker-became-their-poster-child-bfaf9ac87825)
 * [Why Docker is Not Yet Succeeding Widely in Production](http://sirupsen.com/production-docker/)
 * [LINUX CONTAINERS WITH DOCKER FORMAT](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/chap-Red_Hat_Enterprise_Linux-7.0_Release_Notes-Linux_Containers_with_Docker_Format.html) - RHEL 7 Release Notes
-* []()
+* [Kubernetes](https://mesosphere.com/blog/2015/04/22/making-kubernetes-a-first-class-citizen-on-the-dcos/) - enabler for public/private cloud
 
 **Environment management**
 * [Vagrant](http://www.linuxjournal.com/content/vagrant)
