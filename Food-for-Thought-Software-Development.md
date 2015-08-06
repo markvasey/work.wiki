@@ -150,6 +150,7 @@
 * [LINUX CONTAINERS WITH DOCKER FORMAT](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/chap-Red_Hat_Enterprise_Linux-7.0_Release_Notes-Linux_Containers_with_Docker_Format.html) - RHEL 7 Release Notes
 * [Kubernetes](https://mesosphere.com/blog/2015/04/22/making-kubernetes-a-first-class-citizen-on-the-dcos/) - enabler for public/private cloud
 * [Intel paper on virtualisation](http://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&frm=1&source=web&cd=6&cad=rja&uact=8&ved=0CD4QFjAFahUKEwje14zOiYDHAhXMjtsKHaQCAFo&url=http://www.intel.com/content/dam/www/public/us/en/documents/white-papers/linux-containers-hypervisor-based-vms-paper.pdf&ei=TKO4Vd6BM8yd7gakhYDQBQ&usg=AFQjCNGwF4kEXHae_WLAwegHw52q1fMs7Q)
+* [Cloud native computing foundation](https://cncf.io/) - unifying deployment technologies 
 
 **Environment management**
 * [Vagrant](http://www.linuxjournal.com/content/vagrant)
