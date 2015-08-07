@@ -222,6 +222,7 @@
 [FAQ on Dyomite [Netflix]](https://github.com/Netflix/dynomite/wiki/FAQ#why-not-just-use-cassandra) - contains a critique on Cassandra's Java implementation and risk of GC delays
 * [Call me maybe: Cassandra](https://aphyr.com/posts/294-call-me-maybe-cassandra/) - **very good overview of Consistency**
 ... and [DataStax](http://www.datastax.com/what-we-offer/products-services/datastax-enterprise/compare)
+* [Data Modelling in Cassandra](http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling)
 
 **Aerospike**
 * [Aerospike much faster than Cassandra](http://www.aerospike.com/press-releases/curse-powered-by-aerospike-scales-1m-users/?mkt_tok=3RkMMJWWfF9wsRonuq7BZKXonjHpfsX56+wtWaC/lMI/0ER3fOvrPUfGjI4ATMtjI+SLDwEYGJlv6SgFSLLMMbh137gOWhk=)
