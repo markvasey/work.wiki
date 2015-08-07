@@ -57,6 +57,7 @@
 * [Passive Data Governance](http://www.dataversity.net/take-action-passive-data-governance-strategy/)
 * [G8 Open Data Charter and Technical Annex](https://www.gov.uk/government/publications/open-data-charter/g8-open-data-charter-and-technical-annex)
 * [https://github.com/schemastore/schemastore/](https://github.com/schemastore/schemastore/)
+* [Data Catalog](http://azure.microsoft.com/en-us/services/data-catalog/)
 
 **Data Analytics**
 * [Business users neglect deep data analytics in favour of limited self-service tools](http://tessella.com/coverage/information-age-business-users-neglect-deep-data-analytics-favour-limited-self-service-tools-research/#.VUH1b5jF_D9)
