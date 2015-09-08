@@ -152,6 +152,7 @@
 * [Kubernetes](https://mesosphere.com/blog/2015/04/22/making-kubernetes-a-first-class-citizen-on-the-dcos/) - enabler for public/private cloud
 * [Intel paper on virtualisation](http://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&frm=1&source=web&cd=6&cad=rja&uact=8&ved=0CD4QFjAFahUKEwje14zOiYDHAhXMjtsKHaQCAFo&url=http://www.intel.com/content/dam/www/public/us/en/documents/white-papers/linux-containers-hypervisor-based-vms-paper.pdf&ei=TKO4Vd6BM8yd7gakhYDQBQ&usg=AFQjCNGwF4kEXHae_WLAwegHw52q1fMs7Q)
 * [Cloud native computing foundation](https://cncf.io/) - unifying deployment technologies 
+* [Containers: Docker, Windows and Trends ](http://azure.microsoft.com/en-us/blog/containers-docker-windows-and-trends/)
 
 **Environment management**
 * [Vagrant](http://www.linuxjournal.com/content/vagrant)
