@@ -177,6 +177,7 @@
 * [DynamoDB for json parsing and dynamic index creation](http://www.allthingsdistributed.com/2014/10/document-model-dynamodb.html) - closer to MongoDB now with queries possible
 * [Article with examples on queries supported on json](http://aws.amazon.com/blogs/aws/dynamodb-update-json-and-more/) - nested queries possible and updates
 * [Amazon Boosts JSON Support in DynamoDB NoSQL Database](http://www.infoq.com/news/2014/10/aws-dynamo-json) - queries into json
+* [Amazon DynamoDB: Elasticsearch Integration](https://aws.amazon.com/about-aws/whats-new/2015/08/amazon-dynamodb-elasticsearch-integration/)
 
 **Amazon - EC2, S3**
 * [AWS Speed Test: What are the Fastest EC2 and S3 Regions?](http://www.javacodegeeks.com/2014/08/aws-speed-test-what-are-the-fastest-ec2-and-s3-regions.html)
@@ -201,6 +202,7 @@
 * [DocumentDB | Hacker News](https://news.ycombinator.com/item?id=8209004)
 * [8 NoSQL DB's available in Azure](http://www.opennessatcee.com/post/99390850404/8-open-source-nosql-databases-in-azure-do-you#)
 * [Microsoft releases DocumentDB](http://www.zdnet.com/article/microsoft-makes-its-nosql-database-service-generally-available/)
+* [Azure DocumentDB: JavaScript as Modern Day T-SQL ](http://azure.microsoft.com/en-us/blog/azure-documentdb-javascript-as-modern-day-t-sql/)
 
 **Azure Stream Abalytcs**
 * [Real-time event processing with Azure Stream Analytics](http://azure.microsoft.com/blog/2014/10/29/announcing-azure-stream-analytics-for-real-time-event-processing/)
