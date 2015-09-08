@@ -5,6 +5,7 @@
 * [Logical fallacies](http://email.getpocket.com/wf/click?upn=taBGH0n3p5fmoPVsUKbIp9spjQRPLxTP0dLL-2FsZfEBQlnVMhcB42qvzuv2MSl5C1hSbWb7B6ieCsxYOYhWtQjflAXSk8o2D2hw5-2BEKJElJZ-2FVuLilt3IivxNOSCc-2BMqxzElT4ufwjXCa92BHXH2r3uCL4-2F2YVm4e-2Feg3B07MBnBcPLkjf4iqqnW3fXVWD3wj_-2Bl23-2FiMHJvCVLZ3jcnyS69vRjNy9S-2B6FhYfbzF08cinAn9-2BljPDM1l3O0l1uCwr09YmcOddGE0S19mxfF473qEEGSgRNYt9kBqeypZWESZs8qeFzcYy9-2F5xOKvY7KEVhCQyzVqBEv-2FbVtwKWkoIz8M2xMm8-2BjPRdKKZ89LlScVv-2FkzEp2X8C5tKU1EAiEpHm7TB2NqZRO2aCxZw1vPOpHTHz5KA3J-2B0NDpnZW6To9Y1e16X8JDeDJq-2BjUQ7lqALASUDvyBQRB4qzfPd78sN2wHcHFAAW-2BBZNdEBEHWj-2BY7lrMsAxvBwrJFkE5RB-2BsNH-2Bdg56J-2FqMiTnw-2BK4zxIGRpcHzb4ni9iaUq0ojhGamMNLChxXJkmtqbCTdAoztFZST0-2BvGUdJ6-2FVlThr-2B0wdbU3CwdrSeRdJ9twtCJWtIC1VAhU0fwNnGsJLJsVp-2B3UnH3-2BUxjfhji1y9bBFT1rPjtw0aOk-2BuZpi8kdi7-2BT50K7xFdeWExPb7R7UdkANFX3cvx33Xj1z79e4Il-2B3S1I6D9ng-3D-3D)
 
 **Management**
+* [Amazon Leadership Principles ](http://www.amazon.jobs/principles?&tag=rnwap-20)
 * [9 Lessons from Lean In for Entrepreneurs](http://iamvictorio.us/post/50823280732/9-lessons-from-lean-in-for-entrepreneurs)
 * [Magic of the Brain Dump](http://blog.attendmind.com/2013/05/the-magic-of-brain-dump.html)
 * [...building a new kind of company with no managers](http://firstround.com/article/How-Medium-is-building-a-new-kind-of-company-with-no-managers)
