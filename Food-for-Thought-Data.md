@@ -37,6 +37,7 @@
 * [Highly Available Transactions: Virtues and Limitations](http://arxiv.org/pdf/1302.0309.pdf)
 * [Replicated Data Consistency Explained Through Baseball](http://research.microsoft.com/pubs/157411/ConsistencyAndBaseballReport.pdf)
 * [Turning the database inside-out with Apache Samza](http://www.confluent.io/blog/turning-the-database-inside-out-with-apache-samza/)
+* [RDBMSs](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
 
 **Time Clocks**
 * [Time, Clocks and the Ordering of Events in a Distributed System](http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#time-clocks)
