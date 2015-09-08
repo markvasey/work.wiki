@@ -346,6 +346,7 @@ with...
 
 **Apache Drill**
 * [Drill integration with Spark](https://www.mapr.com/company/press-releases/mapr-announces-initiative-integration-between-apache-drill-and-apache-spark) - rick query support
+* [Apache Drill - Schema-free SQL for Hadoop, NoSQL and Cloud Storage ](http://drill.apache.org/)
 
 **[CEPs](http://en.wikipedia.org/wiki/Complex_event_processing) (ESPER)**
 * [ESPER](http://esper.codehaus.org/)
@@ -445,7 +446,7 @@ MS SQL Server 2014 aka [[Hekaton]]
 
 **SQL over NoSQL**
 * [Slamdata](http://www.infoworld.com/article/2858112/application-development/mongodb-first-data-analytics-tool.html) - SQL over MongoDB
-
+* [Intro to NoSQL](http://www.c-sharpcorner.com/UploadFile/f0b2ed/introduction-of-nosql-database/)
  
 **with Hadoop...**
 * [Hadoop and MongoDB Use Cases](http://docs.mongodb.org/ecosystem/use-cases/hadoop/)
