@@ -103,6 +103,8 @@ Think outside your company; look at what companies/individuals in the outside wo
 
 ### Enterprise Architecture Factorisation
 
+There will be natural lines of demarcation within the processes that you are designing. Identify these demarcation lines. Use them to factor the problem space.
+
 Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions. Factorisation enables abstractions which in turn can enable decoupling.
 
 * Consider layers:
