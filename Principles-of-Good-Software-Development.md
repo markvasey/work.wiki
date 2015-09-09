@@ -84,7 +84,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Prefer delivery to presentation
 * Prefer engineering diagrams and code to PowerPoint, Word etc
 * Prefer evolution to revolution (less risky)
-* Prefer feasibile to utopian
+* Prefer feasible to utopian
 * When integrating a software package into a proprietary stack, abstract...
  * Avoid vendor lock-in by abstracting the integration points
  * Allow for technology swap-outs in the future
