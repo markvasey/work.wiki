@@ -496,6 +496,9 @@ MS SQL Server 2014 aka [[Hekaton]]
 **SlashDB**
 * [slashdb](http://www.slashdb.com/) - REST API for relational DBs
 
+**RethinkDB**
+* [Ten-minute guide with RethinkDB and JavaScript](http://rethinkdb.com/docs/guide/javascript/)
+
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
 * [R tutorial](http://www.burns-stat.com/documents/tutorials/impatient-r/)
