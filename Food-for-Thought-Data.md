@@ -140,7 +140,9 @@
 * [Hadoop tutorial 1](http://www.ibm.com/developerworks/data/library/techarticle/dm-1209hadoopbigdata/)
 * [hadoop 2.0 and YARN architecture](http://bigdataanalyticsnews.com/hadoop-2-0-yarn-architecture/)
 * [Hadoop as an adjunct data warehouse](https://gigaom.com/2015/02/01/hadoops-new-role-adjunct-data-warehouse/)
-8 [Hadoop and Big Data](http://www.datamation.com/data-center/hadoop-and-big-data.html) - Hadoop and Big Data are dramatically impacting business, yet the exact relationship between Hadoop and Big Data remains open to discussion.
+* [Hadoop and Big Data](http://www.datamation.com/data-center/hadoop-and-big-data.html) - Hadoop and Big Data are dramatically impacting business, yet the exact relationship between Hadoop and Big Data remains open to discussion.
+* [Real-Time Stream Processing as Game Changer in a Big Data World with Hadoop and Data Warehouse](http://www.infoq.com/articles/stream-processing-hadoop)
+* [Cassandra, Hive, and Hadoop: How We Picked Our Analytics Stack](http://blog.markedup.com/2013/02/cassandra-hive-and-hadoop-how-we-picked-our-analytics-stack/?foo=bar)
 
 **and Pig...**
 * [Pig Latin and Hive](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Reference%20Materials/CloudDB-2014-Lect10-full.pdf)
@@ -266,6 +268,7 @@
 * [Apache Kafka integration](http://www.cloudera.com/content/cloudera/en/developers/home/cloudera-labs/apache-kafka.html)
 * [[Stac - Kafka and Samza]]
 * [kafka-ws.md @ GitHub](https://gist.github.com/pk11/36b7526fb4a04badd7a7)
+* [Benchmarking Apache Kafka: 2 Million Writes Per Second (On Three Cheap Machines)](https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines)
 
 **Confluent.io**
 * [High performance streaming with Kafka](http://www.confluent.io)
@@ -498,6 +501,7 @@ MS SQL Server 2014 aka [[Hekaton]]
 
 **RethinkDB**
 * [Ten-minute guide with RethinkDB and JavaScript](http://rethinkdb.com/docs/guide/javascript/)
+* [RethinkDB 2.0: production ready](http://rethinkdb.com/blog/2.0-release/)
 
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
