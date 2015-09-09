@@ -102,6 +102,9 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Try and validate costs of a design (solution) up-front
 
 ### Enterprise Architecture Factorisation
+
+Proper factorisation will result in converging similarfunctions and standardising their (otherwise possibly disparate) design.
+
 * Consider layers:
  * Data services
  * Computation services
