@@ -7,6 +7,7 @@
 * [DevOps, the hero of IT world](http://www.javaandjava.com/2015/02/03/devops-the-hero-of-it-world/)
 * [DevOps is Not a Feature!](http://www.infoq.com/articles/devops-not-a-feature)
 * [51 Best DevOps Tools for #DevOps Engineers](https://blog.profitbricks.com/51-best-devops-tools-for-devops-engineers/)
+* [From Agile to DevOps at Microsoft Developer Division](http://download.microsoft.com/download/7/3/F/73FD407C-ABCD-4599-90A6-90FFEDFBC9E1/From%20Agile%20to%20DevOps%20at%20Microsoft%20Developer%20Division.pdf)
 
 **Product Development**
 * [Learning from Steve Jobs](http://venturebeat.com/2014/07/13/what-silicon-valley-refuses-to-learn-from-steve-jobs/)
