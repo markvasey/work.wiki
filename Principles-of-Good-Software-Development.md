@@ -103,7 +103,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 
 ### Enterprise Architecture Factorisation
 
-Proper factorisation will result in converging similarfunctions and standardising their (otherwise possibly disparate) design.
+Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions.
 
 * Consider layers:
  * Data services
