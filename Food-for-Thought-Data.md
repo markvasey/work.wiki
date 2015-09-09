@@ -57,6 +57,7 @@
 * [Google wants to show the world how sexy cluster management really is](http://gigaom.com/2014/08/18/google-wants-to-show-the-world-how-sexy-cluster-management-really-is/)
 * [Symphony](http://www.goldmansachs.com/what-we-do/engineering/see-our-work/inside-symphony.html) - <span style="FONT-FAMILY: UniversLTW01-47LightCn, 'Arial Narrow', Arial, Helvetica, sans-serif; FONT-VARIANT: normal; WHITE-SPACE: normal; TEXT-TRANSFORM: none; WORD-SPACING: 0px; FLOAT: none; FONT-WEIGHT: normal; COLOR: rgb(47,51,56); FONT-STYLE: normal; DISPLAY: inline !important; LETTER-SPACING: normal; LINE-HEIGHT: 23px; TEXT-INDENT: 0px"><font size="1">Symphony is a Goldman Sachs-led industry initiative to build a cloud-based, compliant platform for instant communication and content sharing that connects market participants securely</font></span>
 * [Amazon AWS vs Google Cloud Platform vs Microsoft Azure: Which Public Cloud Is Best for You?](http://dazeinfo.com/2015/05/22/amazon-aws-google-cloud-microsoft-azure/)
+* [AWS](Food-for-thought-AWS)
 
 **Data Governance**
 * [Passive Data Governance](http://www.dataversity.net/take-action-passive-data-governance-strategy/)
