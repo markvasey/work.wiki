@@ -108,11 +108,11 @@ There will be natural lines of demarcation within the processes that you are des
 Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions. Factorisation enables abstractions which in turn can enable decoupling.
 
 * Consider layers:
- * Data services
+ * Data persistence & caching services
+ * Messaging infrastructure
  * Computation services
- * Workflow services
- * User interaction services
- * Collaboration services
+ * Workflow & orchestration
+ * User interaction
  * ...
 * Look for similarities and synergies
  * with a view to building cross-function, cross-asset services
