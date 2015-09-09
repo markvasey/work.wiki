@@ -203,3 +203,9 @@ Deserves a whole page to itself!
 * Prefer tools over manual processes/procedures
 * Prefer scripts/code over documentation
 * Prefer machines over people
+
+### Infrastructure Corollaries
+* A cloud provider may be cheaper than attempting to purchase, host and operate infrastructure internally
+* A cloud provider may be more transparent
+* Cloud infrastructure can be scaled up or down
+* Users of cloud infrastructure may be positively motivated to manage their costs better, eg through simpler billing and hence accountability
