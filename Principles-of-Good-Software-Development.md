@@ -85,7 +85,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Prefer engineering diagrams and code to PowerPoint, Word etc
 * Prefer evolution to revolution (less risky)
 * Prefer feasibility to utopia
-* When integrating a software package into a proprietary stack, abstract
+* When integrating a software package into a proprietary stack, abstract...
  * Avoid vendor lock-in by abstracting the integration points
  * Allow for technology swap-outs in the future
  * Use the core functionality of the software package, not every feature
@@ -103,7 +103,7 @@ Think outside your company; look at what companies/individuals in the outside wo
 
 ### Enterprise Architecture Factorisation
 
-Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions.
+Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions. Factorisation enables abstractions which in turn can enable decoupling.
 
 * Consider layers:
  * Data services
