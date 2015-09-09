@@ -4,6 +4,8 @@ When it comes to composing a software system, there are a myriad ways of acquiri
 
 ## Software offerings
 
+These are all context sensitive, specifically when scope is considered. So it may be preferable with small scope to prefer, a library or a package, over a service or platform. For large scope, however, a complete off-the-shelf platform may be preferable to a set of smaller parts. It depends on the scope of the decision you are making.
+
 In general, one could consider:
 
 1. Prefer buying a *platform* over buying a *service*
