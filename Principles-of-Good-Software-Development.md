@@ -98,6 +98,8 @@ Think outside your company; look at what companies/individuals in the outside wo
 * Don't fall into the trap of building vertical (asset specific) solutions
 * Don't fall into the trap of building siloed (function specific) solutions
 * Be aware of building a complex, siloed utopian architecture
+* Try and validate the complexity of a design (solution) up-front
+* Try and validate costs of a design (solution) up-front
 
 ### Enterprise Architecture Factorisation
 * Consider layers:
