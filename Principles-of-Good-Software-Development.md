@@ -32,7 +32,7 @@ From a customer's perspective, good software should play a part in achieving the
  * not through org or process, through culture and constant collaboration
 * “Live Service” Culture
  * Prioritise fixing the live services over adding new features, delivering projects etc.
- * See: [](From Agile to DevOps at Microsoft Developer Division)
+ * See: [From Agile to DevOps at Microsoft Developer Division](http://download.microsoft.com/download/7/3/F/73FD407C-ABCD-4599-90A6-90FFEDFBC9E1/From%20Agile%20to%20DevOps%20at%20Microsoft%20Developer%20Division.pdf)
 * Incentivise teams to fix issues rather than work around them
  * If you “address” the issue but the solution is more complex, with more process, or more people, you’ve failed
 * Use the [“5-why’s”](https://en.wikipedia.org/wiki/5_Whys)([six-sigma](https://en.wikipedia.org/wiki/Six_Sigma)) to properly understand an issue
