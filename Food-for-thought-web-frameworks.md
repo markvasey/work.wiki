@@ -1,6 +1,6 @@
 Javascript
 * [NodeJS](https://nodejs.org/en/)
-** News's : [v4.0 release notes](https://nodejs.org/en/blog/release/v4.0.0/)
+ * News's : [v4.0 release notes](https://nodejs.org/en/blog/release/v4.0.0/)
 * [Meteor](http://www.meteor.com/)
 * [Netflix io](http://netflix.github.io/falcor/)
 
