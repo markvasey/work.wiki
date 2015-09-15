@@ -41,6 +41,9 @@
 * [RDBMSs, Berkeley Uni](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
 * [How does an RDBMS work](http://coding-geek.com/how-databases-work/)
 
+**Computational Paradigms**
+* [A Comparison of Approaches to Large-Scale Data Analysis](http://database.cs.brown.edu/sigmod09/benchmarks-sigmod09.pdf)
+
 **Time Clocks**
 * [Time, Clocks and the Ordering of Events in a Distributed System](http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#time-clocks)
 * [The Byzantine Generals Problem (with Marshall Pease and Robert Shostak)](http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#byz)
