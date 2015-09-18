@@ -34,3 +34,20 @@ Storage      | Data storage, query and distribution. | Includes [CRUD](https://e
 Warehousing  | Standardised, normalised, long-term retention of key data. | Typically extracted from storage and transformed to the target representations.
 Sourcing     | Data sourcing - cleansing, normalisation, aggregation, validation and ingestion. | For example Bloomberg instrument data.
 Connectivity | Market connectivity | For Market Data, Trading, Post Trade and Clearing. Including [colocation](https://en.wikipedia.org/wiki/Colocation_centre).
+
+### XaaS Domains
+
+Another factorisation could be by "as-a-service" as follows:
+
+Domain         | XaaS  | Example
+-------------- | ----- | -------
+Platform       | PaaS  | -
+Application    | SaaS  | -
+Reporting      | DaaS  | Spotfire, OBIEE, Qlikview
+Database       | DBaaS | RDBMS, Document, Graph, Time-series...
+Container      | IaaS  | Docker, Kubernetes, OpenShift...
+Monitoring     | IaaS  | Corvil, Geneos, Splunk...
+OS             | IaaS  | RHEL, Windows
+Virtualisation | IaaS  | Hypervisor
+Storage        | IaaS  | Filesystem, SSD...
+Hardware       | Iaas  | Servers
