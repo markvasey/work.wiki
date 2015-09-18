@@ -2,7 +2,11 @@
 
 Consider a generic technology stack comprising a range of applications, for instance a trading system that provides front-to-back services across the functions of an investment bank.
 
+## Use Case
+
 Consider a system where there is connectivity to market data sources, to exchanges, to customers through portals and other electronic channels, where there is automated pricing, algorithmic trading, dealing, books and records, risk management, settlement, regulatory reporting etcetera.
+
+### Factorisation
 
 Considering only technology stack, and looking for "natural lines of demarcation", you might consider the following:
 
@@ -10,5 +14,9 @@ Considering only technology stack, and looking for "natural lines of demarcation
 * looking at technology capabilities
 * considering separation of concerns
 
+#### Domains
+
 Looking at such a technology stack through the above lenses, you might identify the following domains.
 An _domain_ is defined as a foundational technology service, that is business agnostic, but atop which you can compose business applications. A domain is analogous to an [AWS platform service](http://aws.amazon.com/products).
+
+### Example Domains
