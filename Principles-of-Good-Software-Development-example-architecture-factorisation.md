@@ -1,6 +1,6 @@
 # Example Architectural Factorisation
 
-Consider a generic technology stack comprising a range of applications, for instance a [trading system](http://www.investopedia.com/university/tradingsystems/) that provides front-to-back services across the functions of an [investment bank](http://www.investopedia.com/terms/i/investmentbank.asp).
+Consider the complete technology stack of a complex enterprise line-of-business application, for instance a [trading system](http://www.investopedia.com/university/tradingsystems/) that provides front-to-back services across the functions of an [investment bank](http://www.investopedia.com/terms/i/investmentbank.asp).
 
 ## Use Case
 
