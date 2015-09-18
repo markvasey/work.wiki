@@ -118,6 +118,8 @@ Proper factorisation enables convergence of similar functions and hence standard
  * with a view to building cross-function, cross-asset services
  * Avoid clear duplication; try to re-use systems, services, components etc
 
+[Example factorisation](Principles-of-Good-Software-Development-example-architecture-factorisation).
+
 ## Data
 
 ### Data Modelling
