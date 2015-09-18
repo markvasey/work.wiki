@@ -24,3 +24,13 @@ An _domain_ is defined as a foundational technology service, that is business ag
 Domain       | Definition | Comments
 ------------ | ---------- | --------
 Presentation | Graphical User Interfaces | Including real-time dashboards,and any third party GUIs such as Bloomberg, Reuters, EBS
+Distribution | Data distribution & delivery | Internally and externally, including file copies, email, FTP etc.
+Reporting    | Report production | Both automated and manual, high and low fidelity, batch and ad hoc.
+API          | Service interfaces | Includes both asset and function specific interfaces. Eg structured data generation (eg interest rate curve curve/volatility surface building).
+Workflow     | IT orchestration and automation of business processes.
+Computation  | Computational processing. | Eg large data, high complexity calculations; valuation of deals portfolios, risk calculations. Analytical processing. Eg large data, low complexity calculations; time series processing.
+Messaging    | Inter- and intra- application (including inter process) communications. | Typically enterprise wide. Asynchronous communication mechanisms. Includes “low latency”, peer-to-peer and broker based “queues”. Includes real-time data distribution / messaging – eg for market data. Message transformation is included in this domain also.
+Storage      | Data storage, query and distribution. | Includes [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete), streaming, and caching.
+Warehousing  | Standardised, normalised, long-term retention of key data. | Typically extracted from storage and transformed to the target representations.
+Sourcing     | Data sourcing - cleansing, normalisation, aggregation, validation and ingestion. | For example Bloomberg instrument data.
+Connectivity | Market connectivity | For Market Data, Trading, Post Trade and Clearing. Including [colocation](https://en.wikipedia.org/wiki/Colocation_centre).
