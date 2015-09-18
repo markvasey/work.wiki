@@ -39,13 +39,13 @@ Connectivity | Market connectivity | For Market Data, Trading, Post Trade and Cl
 
 Another factorisation could be by "as-a-service" as follows:
 
-Domain         | XaaS  | Example
+Domain         | [XaaS](https://en.wikipedia.org/wiki/Cloud_computing)  | Example
 -------------- | ----- | -------
-Platform       | PaaS  | -
-Application    | SaaS  | -
-Reporting      | DaaS  | Spotfire, OBIEE, Qlikview
-Database       | DBaaS | RDBMS, Document, Graph, Time-series...
-Container      | IaaS  | Docker, Kubernetes, OpenShift...
+Platform       | [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)  | -
+Application    | [SaaS](https://en.wikipedia.org/wiki/Software_as_a_service)  | -
+Data           | [DaaS](https://en.wikipedia.org/wiki/Data_as_a_service)  | [json](http://json.org/), [POJO](https://en.wikipedia.org/wiki/Plain_Old_Java_Object)
+Database       | [DBaaS](https://en.wikipedia.org/wiki/Cloud_database) | RDBMS, Document, Graph, Time-series...
+Container      | IaaS  | [Docker](https://www.docker.com/whatisdocker), [Kubernetes](http://kubernetes.io/), [OpenShift](https://enterprise.openshift.com/)...
 Monitoring     | IaaS  | Corvil, Geneos, Splunk...
 OS             | IaaS  | RHEL, Windows
 Virtualisation | IaaS  | Hypervisor
