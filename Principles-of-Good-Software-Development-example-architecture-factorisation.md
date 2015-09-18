@@ -4,7 +4,7 @@ Consider a generic technology stack comprising a range of applications, for inst
 
 ## Use Case
 
-Consider a trading system where there is connectivity to market data sources, to exchanges, to customers through portals and other electronic channels, where there is automated pricing, algorithmic trading, dealing, books and records, risk management, settlement, regulatory reporting etcetera.
+Consider a trading system where there is connectivity to market data sources, to exchanges, to customers through portals and other electronic channels, where there is automated pricing, algorithmic trading, dealing, books and records, risk management, settlement, regulatory reporting etcetera. ([Purely illustrative example](http://www.ksvali.com/wp-content/uploads/2009/08/fixed_income_trading_system_architecture.pdf).)
 
 ### Factorisation
 
