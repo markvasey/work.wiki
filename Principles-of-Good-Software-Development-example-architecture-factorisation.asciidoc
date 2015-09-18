@@ -11,4 +11,4 @@ Considering only technology stack, and looking for "natural lines of demarcation
 * considering separation of concerns
 
 Looking at such a technology stack through the above lenses, you might identify the following domains.
-An _domain_ is defined as a foundational technology service, that is business agnostic, but atop which you can compose business applications. A domain is analogous to an [AWS platform service](http://aws.amazon.com/products/).
+An _domain_ is defined as a foundational technology service, that is business agnostic, but atop which you can compose business applications. A domain is analogous to an [AWS platform service](http://aws.amazon.com/products).
