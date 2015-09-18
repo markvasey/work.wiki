@@ -1,10 +1,10 @@
 # Example Architectural Factorisation
 
-Consider a generic technology stack comprising a range of applications, for instance a trading system that provides front-to-back services across the functions of an investment bank.
+Consider a generic technology stack comprising a range of applications, for instance a [trading system](http://www.investopedia.com/university/tradingsystems/) that provides front-to-back services across the functions of an [investment bank](http://www.investopedia.com/terms/i/investmentbank.asp).
 
 ## Use Case
 
-Consider a system where there is connectivity to market data sources, to exchanges, to customers through portals and other electronic channels, where there is automated pricing, algorithmic trading, dealing, books and records, risk management, settlement, regulatory reporting etcetera.
+Consider a trading system where there is connectivity to market data sources, to exchanges, to customers through portals and other electronic channels, where there is automated pricing, algorithmic trading, dealing, books and records, risk management, settlement, regulatory reporting etcetera.
 
 ### Factorisation
 
