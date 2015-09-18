@@ -8,7 +8,7 @@ Consider a trading system where there is connectivity to market data sources, to
 
 ### Factorisation
 
-Considering only technology stack, and looking for "natural lines of demarcation", you might consider the following:
+Considering only the technology stack, and looking for "natural lines of demarcation", you might consider the following:
 
 * looking at data flows
 * looking at technology capabilities
