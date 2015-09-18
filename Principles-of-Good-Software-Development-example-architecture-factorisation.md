@@ -19,7 +19,7 @@ Considering only the technology stack, and looking for "natural lines of demarca
 Looking at such a technology stack through the above lenses, you might identify the following domains.
 An _domain_ is defined as a foundational technology service, that is business agnostic, but atop which you can compose business applications. A domain is analogous to an [AWS platform service](http://aws.amazon.com/products).
 
-Domains are conceptual groupings of technology functions. They provide a logical framework to reason about a systems architecture.
+Domains are conceptual groupings of technology functions. They provide a logical framework to reason about a systems architecture. A domain may map one-to-one to an enterprise service, ie a physical instantiation of the function realised as an actual software service.
 
 ### Some Domains Definitions
 
