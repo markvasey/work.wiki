@@ -511,6 +511,10 @@ MS SQL Server 2014 aka [[Hekaton]]
 **FiloDB**
 * [FiloDB + Cassandra + Spark = Lightning-fast Analytics](http://velvia.github.io/Introducing-FiloDB/)
 
+**PipelineDB**
+* [The Streaming SQL Database](https://www.pipelinedb.com/)
+* [SQL on Kafka](https://www.pipelinedb.com/blog/sql-on-kafka)
+
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
 * [R tutorial](http://www.burns-stat.com/documents/tutorials/impatient-r/)
