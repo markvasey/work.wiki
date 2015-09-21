@@ -30,6 +30,7 @@
 *  - "Those financial institutions that remake themselves fastest in the model of software engineering first companies such as Google or Facebook, including picking a forward-thinking technologist as chief executive, will be the true benefactors of this new era in finance."
 * [Adopting Technologies for the Sake of Technologies](http://weblogs.asp.net/shijuvarghese/archive/2013/10/23/adopting-technologies-for-the-sake-of-technologies.aspx)
 * [Scaled Agile](http://www.scaledagileframework.com/agile-architecture/)
+* [Making Good Software - My ten development principles](http://www.makinggoodsoftware.com/2010/03/13/my-ten-development-principles/)
 
 * [Enterprise Data Grids](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Reference%20Materials/enterprise-data-grid-messaging.pdf) ie enterprise data caches, eg fronts to databases for high speed / low latency data access
 * [Simple sketches for diagramming your software architecture](http://www.codingthearchitecture.com/presentations/bouvet2014-simple-software-architecture-sketches) - some interesting thoughts on why diagrams are useful and which are
