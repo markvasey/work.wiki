@@ -21,6 +21,7 @@ From a customer's perspective, good software should play a part in achieving the
 
 # Principles
 
+This article is opinions about principles of good software development. It is distinct from enterprise architecture. This [post](http://eapj.org/on-slippery-ice-20141101/) gives a good distinction of the two.
 ## Culture
 
 * Embrace Agile
