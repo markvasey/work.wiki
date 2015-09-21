@@ -508,6 +508,9 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [Ten-minute guide with RethinkDB and JavaScript](http://rethinkdb.com/docs/guide/javascript/)
 * [RethinkDB 2.0: production ready](http://rethinkdb.com/blog/2.0-release/)
 
+**FiloDB**
+* [FiloDB + Cassandra + Spark = Lightning-fast Analytics](http://velvia.github.io/Introducing-FiloDB/)
+
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
 * [R tutorial](http://www.burns-stat.com/documents/tutorials/impatient-r/)
