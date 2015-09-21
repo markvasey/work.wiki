@@ -523,6 +523,11 @@ MS SQL Server 2014 aka [[Hekaton]]
 **S**
 * [S - wikipedia](http://en.wikipedia.org/wiki/S_(programming_language))
 
+**ramda-cli**
+* [A command-line tool for processing data with functional pipelines](https://github.com/raine/ramda-cli/blob/master/README.md)
+* [Ramda  by Scott Sauyet and Buzz de Cafe is a functional library that is similar to Underscore, but has a very different API style](http://dailyjs.com/2014/05/22/ramda-scrollreveal/)
+* [Why Ramda?, Two-Way Data Binding Review](http://dailyjs.com/2014/06/11/ramda-two-way/)
+
 **Critiques of "NoSQL" databases**
 * [Big Data tools cost too much, do too little](http://www.channelregister.co.uk/2013/02/28/hadoop_no_sql_dont_believe_the_hype/)
 
