@@ -16,4 +16,4 @@ Note the [Agile Manifesto](http://www.agilemanifesto.org/) states:
 
 _Individuals and interactions over processes and tools_
 
-ie “interactions” not “meetings” which could be mostly asynchronous (a huge benefit) and impersonal eg via GitHub pull requests, issues etc.
+ie “interactions” not “meetings” - which could perhaps be mostly asynchronous (a _benefit_) and impersonal eg via GitHub pull requests, issues etc.
