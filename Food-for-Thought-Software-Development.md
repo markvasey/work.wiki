@@ -31,10 +31,6 @@
 * [Adopting Technologies for the Sake of Technologies](http://weblogs.asp.net/shijuvarghese/archive/2013/10/23/adopting-technologies-for-the-sake-of-technologies.aspx)
 * [Scaled Agile](http://www.scaledagileframework.com/agile-architecture/)
 * [Making Good Software - My ten development principles](http://www.makinggoodsoftware.com/2010/03/13/my-ten-development-principles/)
-
-**Architecture & Design** - resilience
-* [AWS outage: How Netflix weathered the storm by preparing for the worst](http://www.techrepublic.com/article/aws-outage-how-netflix-weathered-the-storm-by-preparing-for-the-worst/)
-
 * [Enterprise Data Grids](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Reference%20Materials/enterprise-data-grid-messaging.pdf) ie enterprise data caches, eg fronts to databases for high speed / low latency data access
 * [Simple sketches for diagramming your software architecture](http://www.codingthearchitecture.com/presentations/bouvet2014-simple-software-architecture-sketches) - some interesting thoughts on why diagrams are useful and which are
 * [A Distributed Systems Reading List](https://dancres.github.io/Pages/)
@@ -45,6 +41,9 @@
 * <font face="Arial"><font size="2"><span style="FONT-FAMILY: 'Times New Roman','serif'">[Netflix's Chaos Engineering Should Be Mandatory—Everywhere](http://readwrite.com/2014/09/17/netflix-chaos-engineering-for-everyone)</span></font></font>
 * <font face="Arial"><font size="2"><span style="FONT-FAMILY: 'Times New Roman','serif'">[Learn how Bjarne Stroustrup manages technology standards at Morgan Stanley](http://www.morganstanley.com/profiles/bjarne-stroustrup-managing-director-technology/)</span></font></font>
 * <font face="Arial"><font size="2"><span style="FONT-FAMILY: 'Times New Roman','serif'">[Zeta Architecture: Hexagon is the new circle](http://radar.oreilly.com/2015/04/zeta-architecture-hexagon-is-the-new-circle.html)</span></font></font>
+
+**Architecture & Design** - resilience
+* [AWS outage: How Netflix weathered the storm by preparing for the worst](http://www.techrepublic.com/article/aws-outage-how-netflix-weathered-the-storm-by-preparing-for-the-worst/)
 
 **API Design**
 * [API Layer and its responsibilities](http://byterot.blogspot.com/2013/10/api-layer-and-its-responsibilities-rest-viewpoint-webapi-csds-aspnetwebapi.html)
