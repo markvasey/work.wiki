@@ -8,10 +8,10 @@
 <DIV>&nbsp;- originally believed to only work for salesman....</DIV>
 <DIV>&nbsp;- <A href="http://www.wpi.edu/Admin/HR/performance-appraisal.html">Worcester Polytechnic Institute</A>&nbsp;on Pay-for-performance and role of an appraisal</DIV>
 <DIV>&nbsp;&nbsp; - appraisal geared around the employee, training, opportunities. annual pay review uses appraisal as input.</DIV>
-<DIV><A href="http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Management/Performance%20Review%20Process/eguide-pay-for-performance.pdf">Pay for Performance</A>&nbsp;(<A href="http://www.successfactors.com/content/dam/successfactors/en_us/resources/white-papers/eguide-pay-for-performance.pdf">original, successfactors</A>)</DIV>
+<DIV><A href="https://github.com/markvasey/work/tree/master/documentation/people">original, successfactors</A>)</DIV>
 <DIV><A href="http://99u.com/articles/15527/the-age-of-salary-transparency">How Buffer calculate pay</A>&nbsp;- transparency and formulaic</DIV>
 <DIV>&nbsp;- and <A href="http://blog.granttree.co.uk/post/70579054648/why-transparent-salaries-make-sense">Why transparent salaries make sense</A></DIV>
-<DIV>&nbsp;&nbsp; - see: <A href="http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Forms/AllItems.aspx?RootFolder=/sites/Teams/currencyops/Architecture/Development Team/Document Library/Management/Performance Review Process&amp;FolderCTID=&amp;View={85AC28EB-1BD5-4CE2-AC9E-B851CFACC7A1}">here</A>&nbsp;for documents</DIV>
+<DIV>&nbsp;&nbsp; - see: <A href="https://github.com/markvasey/work/tree/master/documentation/people">here</A>&nbsp;for documents</DIV>
 <DIV><A href="http://leadershipfreak.wordpress.com/2014/02/15/how-to-eliminate-performance-reviews/">How to Eliminate Performance Reviews</A>&nbsp; - opinion "<SPAN style="WHITE-SPACE: normal; TEXT-TRANSFORM: none; WORD-SPACING: 0px; FLOAT: none; COLOR: rgb(51,51,51); TEXT-ALIGN: justify; FONT: 13px/16px 'Lucida Grande', Verdana, Arial, sans-serif; DISPLAY: inline !important; LETTER-SPACING: normal; TEXT-INDENT: 0px">Traditional performance reviews distract HR and management from more useful tasks like real human development and culture building.</SPAN>"</DIV>
 <DIV>&nbsp;</DIV>
 <DIV><STRONG>Employee Review Process</STRONG></DIV>
@@ -19,7 +19,7 @@
 <DIV>&nbsp;- employee advice : <A href="http://blog.jongallant.com/2013/04/microsoft-employee-review-model.html#.UYkcMUpvLAq">Jon Gallant</A></DIV>
 <DIV><A href="http://hbr.org/2014/01/how-netflix-reinvented-hr/ar/1">How Netflix Reinvented HR</A></DIV>
 <DIV>
-<DIV>- see: <A href="http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Forms/AllItems.aspx?RootFolder=/sites/Teams/currencyops/Architecture/Development Team/Document Library/Management/Performance Review Process&amp;FolderCTID=&amp;View={85AC28EB-1BD5-4CE2-AC9E-B851CFACC7A1}">here</A> for documents</DIV>
+<DIV>- see: <A href="https://github.com/markvasey/work/tree/master/documentation/people">here</A> for documents</DIV>
 <DIV><A href="http://matt-welsh.blogspot.com/2014/06/the-google-career-path-part-3.html">How Google does reviews and promotions</A></DIV>
 <DIV><A href="http://www.slideshare.net/ericschmidt76/how-google-works-final-1/1">How Google Works</A></DIV>
 <DIV>&nbsp;</DIV>
