@@ -32,6 +32,9 @@
 * [Scaled Agile](http://www.scaledagileframework.com/agile-architecture/)
 * [Making Good Software - My ten development principles](http://www.makinggoodsoftware.com/2010/03/13/my-ten-development-principles/)
 
+**Architecture & Design** - resilience
+* [AWS outage: How Netflix weathered the storm by preparing for the worst](http://www.techrepublic.com/article/aws-outage-how-netflix-weathered-the-storm-by-preparing-for-the-worst/)
+
 * [Enterprise Data Grids](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Reference%20Materials/enterprise-data-grid-messaging.pdf) ie enterprise data caches, eg fronts to databases for high speed / low latency data access
 * [Simple sketches for diagramming your software architecture](http://www.codingthearchitecture.com/presentations/bouvet2014-simple-software-architecture-sketches) - some interesting thoughts on why diagrams are useful and which are
 * [A Distributed Systems Reading List](https://dancres.github.io/Pages/)
