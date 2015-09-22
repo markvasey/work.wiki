@@ -125,6 +125,9 @@
 **Practice**
 * [How a Select statement is processed in PostGres](http://patshaughnessy.net/2014/10/13/following-a-select-statement-through-postgres-internals)
 
+**Databases compared**
+* [11 cutting-edge databases worth exploring now](http://www.infoworld.com/article/2984469/database/11-cutting-edge-databases-worth-exploring-now.html)
+
 **Hadoop** (Apache, Hortonworks, Cloudera)
 * [**Hadoop Technology Stack**](http://www.analyticbridge.com/profiles/blogs/hadoop-technology-stack)
 * [Hadoop 101: An Explanation of the Hadoop Ecosystem](http://java.dzone.com/articles/hadoop-101-explanation-hadoop)
