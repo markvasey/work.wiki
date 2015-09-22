@@ -30,6 +30,7 @@
 * [The best leaders are insatiable learners](http://blogs.hbr.org/2014/09/the-best-leaders-are-insatiable-learners/)
 * [How Google Sold Its Engineers on Management](https://hbr.org/2013/12/how-google-sold-its-engineers-on-management)
 * [Netflix Announces Its New ‘Unlimited’ Maternity And Paternity Leave Program](http://techcrunch.com/2015/08/04/netflix-announces-its-new-unlimited-maternity-and-paternity-leave-program/)
+* [Great places to work](http://flip.it/JM4aB)
 
 **Interviews**
 * [Tech Interview Questions](http://igor.moomers.org/interview-questions/)
