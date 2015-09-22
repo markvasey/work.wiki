@@ -12,8 +12,8 @@ From [Why You Should Say No to Monday Meetings](http://www.inc.com/travis-wright
 
 **In other words, stop bothering people when you don't have to.**
 
-Note the (Agile Manifesto)[http://www.agilemanifesto.org/] states:
+Note the [Agile Manifesto](http://www.agilemanifesto.org/) states:
 
-**Individuals and interactions over processes and tools**
+_Individuals and interactions over processes and tools_
 
 ie “interactions” not “meetings” which could be mostly asynchronous (a huge benefit) and impersonal eg via GitHub pull requests, issues etc.
