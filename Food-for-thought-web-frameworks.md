@@ -3,6 +3,7 @@ Javascript
  * News's : [v4.0 release notes](https://nodejs.org/en/blog/release/v4.0.0/)
 * [Meteor](http://www.meteor.com/)
 * [Netflix io](http://netflix.github.io/falcor/)
+* [Semantic UI](http://semantic-ui.com/)
 
 Java
 * [Play](https://www.playframework.com/)
