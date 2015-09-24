@@ -5,3 +5,6 @@ Some learning resources:
 
 Some articles:
 * [Stay one step ahead of AWS cloud security issues](http://searchaws.techtarget.com/tip/Stay-one-step-ahead-of-AWS-cloud-security-issues?utm_medium=EM&asrc=EM_ERU_47746716&utm_campaign=20150921_ERU%20Transmission%20for%2009/21/2015%20(UserUniverse:%201756190)_myka-reports@techtarget.com&utm_source=ERU&src=5427887)
+
+Incidents:
+* [Summary of the Amazon DynamoDB Service Disruption and Related Impacts in the US-East Region](https://aws.amazon.com/message/5467D2/)
