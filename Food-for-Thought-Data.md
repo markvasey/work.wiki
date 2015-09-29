@@ -166,6 +166,10 @@
 * [BIG DATA Banking On SQL Courtesy Oracle](http://www.gurufocus.com/news/277765/big-data-banking-on-sql-courtesy-oracle) - Oracle providing data integration with Hadoop etc
 [Using Oracle GoldenGate for Trickle-Feeding RDBMS Transactions into Hive and HDFS](http://www.rittmanmead.com/2014/09/using-oracle-goldengate-for-trickle-feeding-rdbms-transactions-into-hive-and-hdfs/)
 
+**with Kudu...**
+* [Introducing Kudu: The New Hadoop Storage Engine for Fast Analytics on Fast Data](http://vision.cloudera.com/introducing-kudu-the-new-hadoop-storage-engine-for-fast-analytics-on-fast-data/)
+* [Kudu: New Apache Hadoop Storage for Fast Analytics on Fast Data](http://blog.cloudera.com/blog/2015/09/kudu-new-apache-hadoop-storage-for-fast-analytics-on-fast-data/)
+
 **Kylin...**
 * [eBay open sources a big, fast SQL-on-Hadoop database](https://gigaom.com/2014/10/22/ebay-open-sources-a-big-fast-sql-on-hadoop-database/) - ReST API, ANSI SQL, scalable to Tb, faster than Hive
 
