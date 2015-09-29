@@ -17,4 +17,4 @@ Articles:
 --
 
 * [Some interesting (technology) reads](Some-interesting-technology-reads)
-* [Curated list of open source or open source licensed documents, guides, books which can read...](https://github.com/nacyot/awesome-opensource-documents/blob/master/README.md)
+* [Curated list of open source (licensed) documents...](https://github.com/nacyot/awesome-opensource-documents/blob/master/README.md)
