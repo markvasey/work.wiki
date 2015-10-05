@@ -32,6 +32,9 @@
 * [Netflix Announces Its New ‘Unlimited’ Maternity And Paternity Leave Program](http://techcrunch.com/2015/08/04/netflix-announces-its-new-unlimited-maternity-and-paternity-leave-program/)
 * [Great places to work](http://flip.it/JM4aB)
 
+**Distractions**
+* [Why developers hate being interrupted](http://thetomorrowlab.com/2015/01/why-developers-hate-being-interrupted/)
+
 **Interviews**
 * [Tech Interview Questions](http://igor.moomers.org/interview-questions/)
 * [Interviewing a front-end developer](http://blog.sourcing.io/frontend-interview)
