@@ -8,3 +8,6 @@ Some articles:
 
 Incidents:
 * [Summary of the Amazon DynamoDB Service Disruption and Related Impacts in the US-East Region](https://aws.amazon.com/message/5467D2/)
+
+Services
+* [Introduction to EC2 Container Service](http://www.infoq.com/articles/intro-aws-ecs)
