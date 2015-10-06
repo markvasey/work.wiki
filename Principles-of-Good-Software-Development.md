@@ -212,6 +212,8 @@ Deserves a whole page to itself!
 
 ## Infrastructure (Hardware)
 
+An outcome of good infrastructure management could be infrastructure flexibility that hides the complexity of the environment / organisation from as many developers as possible.
+
 * Prefer cloud over managing and maintaining your own data centers / servers / infrastructure
 * Prefer tools over manual processes/procedures
 * Prefer scripts/code over documentation
