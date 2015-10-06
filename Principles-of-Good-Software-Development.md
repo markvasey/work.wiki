@@ -108,6 +108,8 @@ There will be natural lines of demarcation within the processes that you are des
 
 Proper factorisation enables convergence of similar functions and hence standardisation of otherwise separate solutions. Factorisation enables abstractions which in turn can enable decoupling.
 
+A layered architecture based on tenets that do not change as the fast as the business, will be longer lasting.
+
 * Consider layers:
  * Data persistence & caching services
  * Messaging infrastructure
