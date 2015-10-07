@@ -281,6 +281,7 @@
 * [[Stac - Kafka and Samza]]
 * [kafka-ws.md @ GitHub](https://gist.github.com/pk11/36b7526fb4a04badd7a7)
 * [Benchmarking Apache Kafka: 2 Million Writes Per Second (On Three Cheap Machines)](https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines)
+* [Kafka Reliability - When it absolutely, positively has to be there](https://www.slideshare.net/gwenshap/kafka-reliability-when-it-absolutely-positively-has-to-be-there?from_m_app=ios) - Cheat sheet on the last slide
 
 **Confluent.io**
 * [High performance streaming with Kafka](http://www.confluent.io)
