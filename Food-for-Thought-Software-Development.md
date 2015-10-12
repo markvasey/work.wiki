@@ -76,6 +76,10 @@
 * [DevelopingMicroservices for the Cloud](http://www.infoq.com/news/2014/11/ucon-microservices-cloud)
 * [Micro service maturity model](https://taidevcouk.files.wordpress.com/2015/02/microservice-maturity-model-proposal-daniel-bryant-danielbryantuk.pdf)
 
+**Testing** - especially distributed systems
+* [Dapper, A Large Scale Distributed Systems Tracing Infrastructure](http://blog.acolyer.org/2015/10/06/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
+* [The Mystery Machine: End-to-end performance analysis of large-scale internet services](http://blog.acolyer.org/2015/10/07/the-mystery-machine-end-to-end-performance-analysis-of-large-scale-internet-services/)
+
 **Secure Coding**
 * [Apple's iOS Secure Coding Standards](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Technical%20Leads%20Materials/SecureCodingGuide.pdf)
 
