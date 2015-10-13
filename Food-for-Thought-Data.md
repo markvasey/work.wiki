@@ -579,6 +579,8 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [How we built analytics.usa.gov](https://18f.gsa.gov/2015/03/19/how-we-built-analytics-usa-gov/)
 * [Architecting Large Enterprise Java Projects by Markus Eisele](http://zeroturnaround.com/rebellabs/architecting-large-enterprise-java-projects-by-markus-eisele/)
 * [Facebook’s cold storage system](https://code.facebook.com/posts/1433093613662262/-under-the-hood-facebook-s-cold-storage-system-/?hn=1)
+* [In-Memory Message & Trade Repositories - QCon](http://qconlondon.com/london-2013/qconlondon.com/dl/qcon-london-2013/slides/JohnTDavies_InMemoryMessageTradeRepositories.pdf)
+* [[In-Memory Message & Trade Repositories - SlideShare](http://www.slideshare.net/mobile/InfoQ/inmemory-message-trade-repositories)
 
 **Data**
 * [G8 meta-data mapping](https://github.com/project-open-data/G8_Metadata_Mapping/blob/master/UKMetadataDetail.md)
