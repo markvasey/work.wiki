@@ -1,0 +1,6 @@
+* [Murex API Development - teknoquants.com](http://www.teknoquants.com/murex-api-development)
+* [Murex from SECO](http://www.seco.com/misk/Murex_Seco.pdf)
+* [Murex MX.3 andthe IBM Storwize V7000 storage system](http://www-01.ibm.com/support/docview.wss?uid=tss1prs5033&aid=1)
+* [Running Murex MX.3 on TIBCO GridServer](http://www.tibco.com.mx/multimedia/ds-gs-murex_tcm43-12413.pdf)
+* [http://www.tibco.com.mx/multimedia/ds-gs-murex_tcm43-12413.pdf](https://oios.un.org/page/download/id/112)
+* [Murex Experts - on the database](http://www.murex.expert/tag/database/)
