@@ -90,6 +90,7 @@
 
 **Comparisons**
 * [Cassandra vs MongoDB vs CouchDB vs Redis....](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
+* [Gartner Magic Quadrant on operational databases (2015)](http://www.gartner.com/technology/reprints.do?id=1-2PO7KOF&ct=151013&st=sb&adbsc=social_launches_20151015_53977136&adbid=654478070645043200&adbpl=tw&adbpr=66780587)
 
 **Polyglot Persistence**
 * [What, Where, and How of Polyglot Persistence](http://www.dataversity.net/slides-polyglot-persistence/)
