@@ -4,6 +4,7 @@ Javascript
 * [Meteor](http://www.meteor.com/)
 * [Netflix io](http://netflix.github.io/falcor/)
 * [Semantic UI](http://semantic-ui.com/)
+* [Facebook's React](http://www.geekwire.com/2015/software-engineering-daily-how-facebooks-react-project-is-reshaping-app-development/)
 
 Java
 * [Play](https://www.playframework.com/)
