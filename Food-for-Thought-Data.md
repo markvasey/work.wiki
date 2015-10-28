@@ -530,6 +530,10 @@ MS SQL Server 2014 aka [[Hekaton]]
 **PalDB**
 * [LinkedIn open-sources PalDB](http://venturebeat.com/2015/10/26/linkedin-open-sources-paldb-a-key-value-store-for-handling-side-data/) - a key-value store for handling ‘side data’
 
+**Greenplum Database**
+* [Pivotal Greenplum Database](http://greenplum.org/) - Open Source Massively Parallel Data Warehouse
+* [Greenplum @ GitHub](https://github.com/greenplum-db) - Massively-Parallel, Shared-Nothing Database based on PostgreSQL
+
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
 * [R tutorial](http://www.burns-stat.com/documents/tutorials/impatient-r/)
