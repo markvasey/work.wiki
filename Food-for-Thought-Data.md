@@ -527,6 +527,9 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [The Streaming SQL Database](https://www.pipelinedb.com/)
 * [SQL on Kafka](https://www.pipelinedb.com/blog/sql-on-kafka)
 
+**PalDB**
+* [LinkedIn open-sources PalDB](http://venturebeat.com/2015/10/26/linkedin-open-sources-paldb-a-key-value-store-for-handling-side-data/) - a key-value store for handling ‘side data’
+
 **R**
 * [How to Transition from Excel to R](https://districtdatalabs.silvrback.com/intro-to-r-for-microsoft-excel-users)
 * [R tutorial](http://www.burns-stat.com/documents/tutorials/impatient-r/)
