@@ -150,6 +150,10 @@
 * [Versioning RESTful Services v2](http://codebetter.com/howarddierking/2013/09/12/versioning-restful-services-v2/)
 * [Principles of good RESTful API Design](http://codeplanet.io/principles-good-restful-api-design/) - good glossary, intro, and guidelines
 
+**Messaging: Solace**
+* [Hardware cuts messaging latency](http://www.computerweekly.com/feature/Hardware-cuts-messaging-latency)
+* [solace vs tibco applicance](http://bigblog.tanbin.com/2012/05/solace-vs-tibco-applicance-opra-volume.html?m=1)
+
 **Containers**
 * [Basics – Docker, Containers, Hypervisors, CoreOS](http://etherealmind.com/basics-docker-containers-hypervisors-coreos/)
 * [Why did Docker catch on and why is it so interesting](http://thenewstack.io/why-did-docker-catch-on-quickly-and-why-is-it-so-interesting/)
