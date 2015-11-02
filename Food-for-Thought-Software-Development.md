@@ -140,6 +140,7 @@
 * [Tools for the Developers to Simulate Slow Internet Connection](http://www.ginktage.com/2013/11/tools-for-the-developers-to-simulate-slow-internet-connection/)
 * [A basic guide to when and how to deploy HTTPS](http://erik.io/blog/2013/06/08/a-basic-guide-to-when-and-how-to-deploy-https/)
 * [As Mobile Roars Ahead, It’s Time To Finally Admit The Web Is Dying](http://techcrunch.com/2014/05/09/as-mobile-roars-ahead-its-time-to-finally-admit-the-world-wide-web-is-dying/)
+* [vert.x 3.1](http://www.slideshare.net/clement.escoffier/vertx-31-be-reactive-on-the-jvm-but-not-only-in-java) - be reactive on the JVM but not only in Java
 
 **Node.js**
 * [Felix's Node.js Convincing the boss guide](http://nodeguide.com/convincing_the_boss.html)
