@@ -602,3 +602,4 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [EMC announces directed availability for DSSD, their Rack scale shared Flash storage solution](http://silvertonconsulting.com/blog/2015/05/06/emcworld2015-day-23-news)
 * [DataStax + HP Moonshot: Scale-out Database Meets Scale-out Infrastructure](http://h30507.www3.hp.com/t5/Reality-Check-Server-Insights/DataStax-HP-Moonshot-Scale-out-Database-Meets-Scale-out/ba-p/183467#.VVy7yJizoyO)
 * [3d XPoint](http://www.bbc.co.uk/news/technology-33675734) - fast memory
+* [Intel Shows Off 3D XPoint Memory Performance](http://www.nextplatform.com/2015/10/28/intel-shows-off-3d-xpoint-memory-performance/)
