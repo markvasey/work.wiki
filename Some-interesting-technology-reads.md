@@ -29,3 +29,4 @@
 * [Static Code Analysis in Linux](http://info.fm.rbsgrp.net/sites/Teams/currencyops/Architecture/Development%20Team/Document%20Library/Technical%20Leads%20Materials/Static%20Fault%20Analysis%20in%20Linux%201407.4346v1.pdf)
 * [How we built the new BBC Homepage](http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d?utm_content=12088358&utm_medium=social&utm_source=twitter) - DevOps, CD, Cloud, newer technologies
 * [What's New in CPUs Since the 80s and How Does It Affect Programmers? ](http://danluu.com/new-cpu-features/)
+* [Five Years of Building Instagram](https://medium.com/backchannel/war-stories-3696d00207ff#.3nphww5tj)
