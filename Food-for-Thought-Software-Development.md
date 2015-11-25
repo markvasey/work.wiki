@@ -76,6 +76,9 @@
 * [DevelopingMicroservices for the Cloud](http://www.infoq.com/news/2014/11/ucon-microservices-cloud)
 * [Micro service maturity model](https://taidevcouk.files.wordpress.com/2015/02/microservice-maturity-model-proposal-daniel-bryant-danielbryantuk.pdf)
 
+**AWS Lambda**
+* [AWS Lambda Makes Serverless Applications A Reality](http://techcrunch.com/2015/11/24/aws-lamda-makes-serverless-applications-a-reality/)
+
 **Testing** - especially distributed systems
 * [Dapper, A Large Scale Distributed Systems Tracing Infrastructure](http://blog.acolyer.org/2015/10/06/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
 * [The Mystery Machine: End-to-end performance analysis of large-scale internet services](http://blog.acolyer.org/2015/10/07/the-mystery-machine-end-to-end-performance-analysis-of-large-scale-internet-services/)
