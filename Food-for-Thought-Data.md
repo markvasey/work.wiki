@@ -540,6 +540,9 @@ MS SQL Server 2014 aka [[Hekaton]]
 **Prometheus**
 * [An open-source service monitoring system and time series database](http://prometheus.io/)
 
+**Grafana**
+* [graph and dashboard builder for visualizing time series metrics](http://grafana.org/) - works with [Prometheus](http://prometheus.io/)
+
 **Greenplum Database**
 * [Pivotal Greenplum Database](http://greenplum.org/) - Open Source Massively Parallel Data Warehouse
 * [Greenplum @ GitHub](https://github.com/greenplum-db) - Massively-Parallel, Shared-Nothing Database based on PostgreSQL
