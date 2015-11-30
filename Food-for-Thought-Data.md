@@ -536,7 +536,7 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [What database does FireBase use?](https://www.quora.com/What-database-does-Firebase-use)
 * [Firebase vs Meteor](https://www.quora.com/Would-using-Firebase-instead-of-MongoDB-make-my-Meteor-app-more-scalable)
 * [The Bolt Compiler for security rules....](https://www.firebase.com/blog/2015-11-09-introducing-the-bolt-compiler.html)
-* [HackerNews API](https://github.com/HackerNews/API) - inpartnership with [FireBase](https://www.firebase.com/)
+* [HackerNews API](https://github.com/HackerNews/API) - in partnership with [FireBase](https://www.firebase.com/)
 
 **Prometheus**
 * [An open-source service monitoring system and time series database](http://prometheus.io/)
