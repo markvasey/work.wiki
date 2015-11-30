@@ -5,6 +5,9 @@ Javascript
 * [Netflix io](http://netflix.github.io/falcor/)
 * [Semantic UI](http://semantic-ui.com/)
 
+Forms
+* [Angular Dynamic Forms](http://angular-js.in/angular-dynamic-forms/)
+
 Java
 * [Play](https://www.playframework.com/)
 
