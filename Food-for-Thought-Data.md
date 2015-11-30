@@ -536,6 +536,7 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [How does FireBase work?](https://www.quora.com/How-does-firebase-work)
 * [What database does FireBase use?](https://www.quora.com/What-database-does-Firebase-use)
 * [Firebase vs Meteor](https://www.quora.com/Would-using-Firebase-instead-of-MongoDB-make-my-Meteor-app-more-scalable)
+* [The Bolt Compiler for security rules....](https://www.firebase.com/blog/2015-11-09-introducing-the-bolt-compiler.html)
 
 **Greenplum Database**
 * [Pivotal Greenplum Database](http://greenplum.org/) - Open Source Massively Parallel Data Warehouse
