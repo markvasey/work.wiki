@@ -205,6 +205,9 @@
 * [AWS Lambda](http://aws.amazon.com/lambda/) - event processing in the cloud
 * [AWS Lambda FAQs](http://aws.amazon.com/lambda/faqs/)
 
+**Amazon Aurora**
+* [Amazon Aurora - MySQL DB](https://aws.amazon.com/rds/aurora/amazon-aurora-infoworld-review/?adbid=677926838383984640&adbpl=tw&adbpr=66780587&adbsc=social_20151218_56510826&sc_campaign=amazon_aurora_iw&sc_category=amazon_aurora&sc_channel=sm&sc_content=infoworld&sc_country=global&sc_geo=global&sc_publisher=tw_go) - Amazon's revved-up database service offers five times the throughput of MySQL and a formidable alternative to Oracle and SQL Server
+
 **Microsoft - Azure Data - DocumentDB**
 * [DocumentDB](http://azure.microsoft.com/en-us/documentation/services/documentdb/)
 * [Interact with DocumentDB resources | Azure](http://azure.microsoft.com/en-us/documentation/articles/documentdb-resources/)
