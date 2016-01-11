@@ -311,6 +311,7 @@
 * [Spark Summit 2014](http://spark-summit.org/2014/agenda#day1)
 * [Spark in context](http://www.cio.com/article/2856293/hadoop-successor-sparks-a-data-analysis-evolution.html)
 * [a case study](http://hortonworks.com/blog/spark-data-science-case-study/) - Apache Spark is their offering at the computational layer. It’s a cache-aggressive data processing engine with first-class Scala, Java and Python API bindings
+* [What’s really going on between Spark and Hadoop ?](https://medium.com/it-s-a-data-world/what-s-really-the-deal-between-spark-and-mapreduce-8dff3e420e4d#.kghpcwmp8)
 
 ...integration
 * [Databricks](http://spark-summit.org/wp-content/uploads/2014/07/Databricks-Update-and-Announcing-Databricks-Cloud-Ion-Stoica.pdf?bcsi_scan_bd03d28dfb03a2fc=kvhTjhKtVGvccjvGirfDb09DxiQRAAAAOFZYLQ==&bcsi_scan_filename=Databricks-Update-and-Announcing-Databricks-Cloud-Ion-Stoica.pdf)
