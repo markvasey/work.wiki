@@ -129,6 +129,9 @@
 **Databases compared**
 * [11 cutting-edge databases worth exploring now](http://www.infoworld.com/article/2984469/database/11-cutting-edge-databases-worth-exploring-now.html)
 
+**Bug Data SQL technologies**
+* [Picking the Right SQL-on-Hadoop Tool for the Job](http://www.datanami.com/2016/01/13/picking-the-right-sql-on-hadoop-tool-for-the-job/)
+
 **Hadoop** (Apache, Hortonworks, Cloudera)
 * [**Hadoop Technology Stack**](http://www.analyticbridge.com/profiles/blogs/hadoop-technology-stack)
 * [Hadoop 101: An Explanation of the Hadoop Ecosystem](http://java.dzone.com/articles/hadoop-101-explanation-hadoop)
