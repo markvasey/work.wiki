@@ -84,6 +84,7 @@
 * [What's in store for big data and security](http://searchsecurity.techtarget.com/feature/The-NoSQL-challenge-Whats-in-store-for-big-data-and-security)
 * [Introduction to Distributed Systems](http://book.mixu.net/distsys/single-page.html) - such as Amazon's Dynamo, Google's BigTable and MapReduce, Apache's Hadoop and so on
 * [How Is Google Analytics So Damn Fast?](http://java.dzone.com/articles/how-google-analytics-so-damn)
+* [The Myth Of In-Memory Computing](http://www.nextplatform.com/2016/02/19/the-myth-of-in-memory-computing/)
 
 ** Java**
 * [QCon London: Low latency Java in the real world - LMAX Exchange and the Zing JVM](http://www.slideshare.net/AzulSystems/qcon-london-low-latency-java-in-the-real-world-lmax-exchange-and-the-zing-jvm)
