@@ -470,6 +470,7 @@ MS SQL Server 2014 aka [[Hekaton]]
 * [How The MongoDB Database Learned To Scale](http://readwrite.com/2015/02/09/mongodb-scale-document-database-nosql) - comments on v3
 * [Spark Example & Key Takeaways ](http://www.mongodb.com/blog/post/using-mongodb-hadoop-spark-part-3-spark-example-key-takeaways)- mongodb  
 * [Making HIPAA Compliant Applications with MongoDB](https://www.mongodb.com/blog/post/making-hipaa-compliant-applications-mongodb)
+* [MongoDB version 2 some operations](http://www.codeproject.com/Articles/1082920/MongoDB-version-some-operations)
 
 **Percona**
 * [Percona Server for MongoDV](https://www.percona.com/?mkt_tok=3RkMMJWWfF9wsRojvqXKZKXonjHpfsX64%2BktUKSg38431UFwdcjKPmjr1YcERMZ0aPyQAgobGp5I5FEASLjYW61kt6UNWA%3D%3D)
