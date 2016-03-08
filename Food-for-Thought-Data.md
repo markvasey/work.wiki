@@ -124,6 +124,10 @@
 **Data Virtualisation**
 * [Teiid](http://teiid.jboss.org/) - data virtualization system that allows applications to use data from multiple, heterogenous data stores.
 
+**Data Layers**
+[hiperfabric](http://www.hiperfabric.com/)
+[Metanautix](http://blogs.microsoft.com/blog/2015/12/18/microsoft-acquires-metanautix-to-help-customers-connect-data-for-business-insights/)
+
 **Practice**
 * [How a Select statement is processed in PostGres](http://patshaughnessy.net/2014/10/13/following-a-select-statement-through-postgres-internals)
 
