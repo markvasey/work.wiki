@@ -136,7 +136,7 @@
 **Databases compared**
 * [11 cutting-edge databases worth exploring now](http://www.infoworld.com/article/2984469/database/11-cutting-edge-databases-worth-exploring-now.html)
 
-**Bug Data SQL technologies**
+**Big Data SQL technologies**
 * [Picking the Right SQL-on-Hadoop Tool for the Job](http://www.datanami.com/2016/01/13/picking-the-right-sql-on-hadoop-tool-for-the-job/)
 
 **Hadoop** (Apache, Hortonworks, Cloudera)
@@ -214,6 +214,9 @@
 **AWS Lambda**
 * [AWS Lambda](http://aws.amazon.com/lambda/) - event processing in the cloud
 * [AWS Lambda FAQs](http://aws.amazon.com/lambda/faqs/)
+
+**Flink**
+* [Apache Flink](https://flink.apache.org/usecases.html)
 
 **Amazon Aurora**
 * [Amazon Aurora - MySQL DB](https://aws.amazon.com/rds/aurora/amazon-aurora-infoworld-review/?adbid=677926838383984640&adbpl=tw&adbpr=66780587&adbsc=social_20151218_56510826&sc_campaign=amazon_aurora_iw&sc_category=amazon_aurora&sc_channel=sm&sc_content=infoworld&sc_country=global&sc_geo=global&sc_publisher=tw_go) - Amazon's revved-up database service offers five times the throughput of MySQL and a formidable alternative to Oracle and SQL Server
