@@ -32,6 +32,7 @@
 * [Transactional NoSQL Database](http://www.infoq.com/articles/MarkLogic-NoSQL-with-Transactions) [CAP/ACID with NoSQL] - review of CAP and implications on ACID - no conflict even by Brewer
 * [Linearizability versus Serializability](http://www.bailis.org/blog/linearizability-versus-serializability/)
 * [CAP and ACID in practice with Java](http://www.infoq.com/articles/MarkLogic-NoSQL-with-Transactions) - MarkLogic
+* [I is for Isolation (MarkLogic)](https://developer.marklogic.com/blog/i-is-for-isolation)
 * [Multi-Version Concurrency Control (MVCC)](http://www.xaprb.com/blog/2014/12/08/eventual-consistency-simpler-than-mvcc/)
 * [Immutability Changes Everything](http://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf)
 * [Principles of an Ideal Database Client](http://lapwinglabs.com/blog/principles-of-an-ideal-database-client)
