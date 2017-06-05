@@ -11,7 +11,7 @@
 <DIV><A href="http://community.gemstone.com/pages/viewpage.action?pageId=6032133">What Is an Enterprise Data Fabric?</A></DIV></DIV>
  
 
-
+<br />
 
 **Big Data**
 * [Big Data- University of Tsukuba, Japan](http://mcsoc-forum.org/2013/files/HideyukiKawashima_MCSoC2013.pdf)
