@@ -76,8 +76,9 @@
 * [DevelopingMicroservices for the Cloud](http://www.infoq.com/news/2014/11/ucon-microservices-cloud)
 * [Micro service maturity model](https://taidevcouk.files.wordpress.com/2015/02/microservice-maturity-model-proposal-daniel-bryant-danielbryantuk.pdf)
 
-**AWS Lambda**
+**AWS Lambda (Server-less architectures)**
 * [AWS Lambda Makes Serverless Applications A Reality](http://techcrunch.com/2015/11/24/aws-lamda-makes-serverless-applications-a-reality/)
+* [Serverless Architectures with Java 8, AWS Lambda, and Amazon DynamoDB — Part 1](https://medium.com/aws-activate-startup-blog/serverless-architectures-with-java-8-aws-lambda-and-amazon-dynamodb-part-1-fde79a6fb3cf)
 
 **Testing** - especially distributed systems
 * [Dapper, A Large Scale Distributed Systems Tracing Infrastructure](http://blog.acolyer.org/2015/10/06/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
