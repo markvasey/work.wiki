@@ -80,6 +80,9 @@
 * [AWS Lambda Makes Serverless Applications A Reality](http://techcrunch.com/2015/11/24/aws-lamda-makes-serverless-applications-a-reality/)
 * [Serverless Architectures with Java 8, AWS Lambda, and Amazon DynamoDB — Part 1](https://medium.com/aws-activate-startup-blog/serverless-architectures-with-java-8-aws-lambda-and-amazon-dynamodb-part-1-fde79a6fb3cf)
 
+**OpenWhisk (Server-less architectures)**
+* [Going Serverless with OpenWhisk](https://www.raymondcamden.com/2016/12/23/going-serverless-with-openwhisk/)
+
 **Testing** - especially distributed systems
 * [Dapper, A Large Scale Distributed Systems Tracing Infrastructure](http://blog.acolyer.org/2015/10/06/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
 * [The Mystery Machine: End-to-end performance analysis of large-scale internet services](http://blog.acolyer.org/2015/10/07/the-mystery-machine-end-to-end-performance-analysis-of-large-scale-internet-services/)
