@@ -1,6 +1,7 @@
 **Roadmap / Strategy**
 * [U.S. Digital Services Playbook](http://playbook.cio.gov/) - manifesto for an architecture
 * [U.K. Gov. Digital Service Standard](https://www.gov.uk/service-manual/service-standard)
+* [Encryption - A Matter of Human Rights | Amnesty](https://www.amnestyusa.org/reports/encryption-a-matter-of-human-rights/)
 
 **Open Source**
 * [Open Source for Mission Critical Systems: 5 Lessons](http://www.wallstreetandtech.com/trading-technology/open-source-for-mission-critical-systems-5-lessons/d/d-id/1268898?)
