@@ -4,6 +4,7 @@
 
 **Open Source**
 * [Open Source for Mission Critical Systems: 5 Lessons](http://www.wallstreetandtech.com/trading-technology/open-source-for-mission-critical-systems-5-lessons/d/d-id/1268898?)
+* [DIGITAL BANKING MANIFESTO: THE END OF BANKS? | MIT REPORT](https://cdn.www.getsmarter.com/career-advice/wp-content/uploads/2016/12/mit_digital_bank_manifesto_report.pdf)
 
 **Business Architecture**
 * [The Subject and Discipline of Business Architecture](http://www.infoq.com/articles/business-architecture)
